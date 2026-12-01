@@ -4116,7 +4116,7 @@ a.art:hover img {
 
   .listing[data-filters='lateral'] .filters {
     position: sticky;
-    top: calc(var(--sticky-top) + 12px);
+    inset: calc(var(--sticky-top) + 12px) auto auto;
     display: block;
     width: auto;
     height: auto;
@@ -4147,6 +4147,7 @@ a.art:hover img {
 
   .listing[data-filters='topo'] .filters {
     position: relative;
+    inset: auto;
     z-index: 6;
     display: block;
     width: auto;
