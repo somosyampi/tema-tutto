@@ -184,11 +184,11 @@ function Section({ section, model }: { section: SectionModel; model: Model }) {
       )
     case 'product-feedback': {
       if (model.page !== 'product') return null
-      const { rated, questions, totals } = model.product
+      const { rated, questions } = model.product
       if (!(rated?.ratings.total ?? 0) && !questions.length) return preview && <Hint>Este produto ainda não tem avaliações nem dúvidas. A seção aparece quando ele tiver.</Hint>
       return (
         <div className="page">
-          <Feedback rated={rated} questions={questions} totals={totals} visible={settings.visible} />
+          <Feedback rated={rated} questions={questions} visible={settings.visible} />
         </div>
       )
     }
@@ -363,22 +363,13 @@ function ProductContent({ store, product, siteUrl, settings }: { store: Store; p
   )
 }
 
-function Feedback({ rated, questions, totals, visible = 4 }: Pick<ProductPage, 'rated' | 'questions' | 'totals'> & { visible?: number }) {
+function Feedback({ rated, questions, visible = 4 }: Pick<ProductPage, 'rated' | 'questions'> & { visible?: number }) {
   const reviews = rated && rated.ratings.total > 0 && <Reviews {...rated} visible={visible} />
   const asked = questions.length > 0 && <Questions questions={questions} />
   if (!reviews && !asked) return null
-  if (!reviews || !asked) return <div className="feedback">{reviews || asked}</div>
 
   return (
-    <div className="feedback tabs">
-      <input type="radio" name="feedback" id="aba-avaliacoes" className="tab-reviews" defaultChecked />
-      <label htmlFor="aba-avaliacoes">
-        Avaliações <span>{totals[0]}</span>
-      </label>
-      <input type="radio" name="feedback" id="aba-duvidas" className="tab-questions" />
-      <label htmlFor="aba-duvidas">
-        Dúvidas <span>{totals[1]}</span>
-      </label>
+    <div className="feedback">
       {reviews}
       {asked}
     </div>
