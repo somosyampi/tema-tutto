@@ -2017,9 +2017,12 @@ a.art:hover img {
   font-weight: 800;
 }
 
-.card-free .icon {
+.card-free::before {
+  content: '';
   width: 17px;
   height: 17px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6.5h11v9.5H3zM14 9.5h3.6l3.4 3.8v2.7h-7M5.2 17.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0-3.6 0M15.2 17.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0-3.6 0'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .quick-buy {

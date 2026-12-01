@@ -6,7 +6,6 @@ import { QuickBuy } from '@yampi/store-components/quick-buy'
 import { Rating } from '@yampi/store-components/rating'
 import type { Model } from '@yampi/storefront-core/model'
 import type { CSSProperties, ReactNode } from 'react'
-import { Icon } from './icons'
 import { EXAMPLE_IMAGE, payment } from './shared'
 import Image, { getImageProps } from './shims/image'
 import Link from './shims/link'
@@ -112,12 +111,7 @@ export function Card({ product, options, sizes, eager = false, priority = false,
           )}
           {parcels && <p className="card-parcels">{parcels}</p>}
         </div>
-        {free && (
-          <p className="card-free">
-            <Icon name="truck" />
-            Frete grátis
-          </p>
-        )}
+        {free && <p className="card-free">Frete grátis</p>}
       </div>
       {quick && <QuickBuy skuId={quick} name={product.name} labels={QUICK_LABELS} />}
     </li>
