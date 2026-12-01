@@ -9,5 +9,48 @@
     "img": [
       "https://i.ytimg.com"
     ]
+  },
+  "catalog": {
+    "description": "O magazine de tudo: um tema denso e organizado para lojas com muitos departamentos, com busca em destaque, menu grande de departamentos, ofertas do dia com relógio, vitrines com abas, faixas de preço, ranking, cupons e preços com Pix e parcelas em todo card.",
+    "highlights": [
+      "Feito para magazines e lojas de eletro, casa, beleza, moda e mercado",
+      "Menu grande de departamentos e busca no centro do cabeçalho",
+      "Ofertas do dia com contagem regressiva até uma data ou à meia-noite",
+      "Vitrine com abas por departamento, ranking e compre por faixa de preço",
+      "Cards com selo de desconto, nota, Pix, parcelas e frete grátis",
+      "Cupons com botão de copiar, marcas, mosaico de campanhas e benefícios",
+      "Presets Tutto, Liquida e Essencial, cada um com seus estilos",
+      "Três estilos de cabeçalho, sacola, rodapé, card e filtros no editor"
+    ],
+    "changes": [
+      "Primeira versão do tema."
+    ],
+    "demo": "https://tema-tutto.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, no preset Tutto, com a busca, a barra de departamentos e o banner com destaques ao lado"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, no preset Tutto, com os departamentos em ícones e as ofertas do dia"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no preset Liquida, com o cabeçalho compacto e as fotos em grade"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, no preset Liquida, com a barra de compra fixa"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no preset Essencial, com o logo no centro e os cards limpos"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, no preset Essencial"
+      }
+    ]
   }
 }
