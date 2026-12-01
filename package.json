@@ -9,7 +9,7 @@
     "build": "storefront-core-build . dist"
   },
   "dependencies": {
-    "@yampi/store-components": "github:somosyampi/store-components#v0.3.6",
+    "@yampi/store-components": "github:somosyampi/store-components#v0.3.7",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
@@ -17,6 +17,6 @@
     "@yampi/storefront-core": "^0.18.0"
   },
   "devDependencies": {
-    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.18.0"
+    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.18.1"
   }
 }
