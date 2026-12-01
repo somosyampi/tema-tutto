@@ -1,0 +1,81 @@
+{
+  "name": "Marcas em destaque",
+  "icon": "badge-check",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Marcas em destaque"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Marcas",
+      "help": "Sem logo, a marca aparece pelo nome.",
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Logo"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 16
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "grade",
+          "label": "Grade"
+        },
+        {
+          "value": "faixa",
+          "label": "Faixa que rola para o lado"
+        }
+      ],
+      "default": "grade"
+    },
+    {
+      "id": "grayscale",
+      "type": "boolean",
+      "label": "Logos em tons de cinza",
+      "group": "Layout",
+      "help": "Ganham a cor ao passar o mouse.",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Cupons",
+  "icon": "gift",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Cupons de desconto"
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "label": "Subtítulo",
+      "default": "Copie o código e use no carrinho"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Cupons",
+      "help": "O código tem de ser o mesmo cadastrado nos cupons da loja.",
+      "fields": [
+        {
+          "id": "code",
+          "type": "text",
+          "label": "Código"
+        },
+        {
+          "id": "value",
+          "type": "text",
+          "label": "Desconto",
+          "placeholder": "10% OFF"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Descrição",
+          "placeholder": "Na primeira compra"
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "label": "Regras",
+          "placeholder": "Válido até 31/12, acima de R$ 99"
+        }
+      ],
+      "max": 6
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "ticket",
+          "label": "Ticket"
+        },
+        {
+          "value": "cartao",
+          "label": "Cartão"
+        }
+      ],
+      "default": "ticket"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

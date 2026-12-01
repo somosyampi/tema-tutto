@@ -1,35 +1,30 @@
-import { RichText } from '@yampi/store-components/rich-text'
 import type { CSSProperties } from 'react'
-import { ICONS } from '../../src/icons'
-import type { Props, Settings } from '../../src/shared'
+import { Icon } from '../../src/icons'
+import { route, Section, withPayment, type Props, type Settings } from '../../src/shared'
+import Link from '../../src/shims/link'
 
-export default function Perks({ settings }: Props) {
-  if (!settings.items.length) return false
+export default function Perks({ settings, store }: Props) {
+  const items = (settings.items as Settings[])
+    .map((item) => ({ ...item, title: withPayment(item.title, store), text: withPayment(item.text, store) }))
+    .filter((item) => item.title || item.text)
+  if (!items.length) return null
 
   return (
-    <ul className="perks" style={{ '--perk-icon': settings.icon_color ?? undefined, '--perk-text': settings.text_color ?? undefined } as CSSProperties}>
-      {settings.items.map((item: Settings, index: number) => {
-        const shape = ICONS[item.icon ?? '']
-
-        return (
-          <li key={index}>
-            {shape && (
-              <svg className="perk-icon" viewBox={shape.viewBox} fill="currentColor" aria-hidden="true">
-                {shape.paths.map(({ d, evenodd }) => (
-                  <path key={d} d={d} fillRule={evenodd ? 'evenodd' : undefined} clipRule={evenodd ? 'evenodd' : undefined} />
-                ))}
-              </svg>
-            )}
-            {typeof item.text === 'string' ? (
-              <span dangerouslySetInnerHTML={{ __html: item.text }} />
-            ) : (
+    <Section name="perks" settings={settings} label="Benefícios" attrs={{ 'data-layout': settings.layout }} style={{ '--perk-icon': settings.icon_color ?? undefined } as CSSProperties}>
+      <ul className="perks">
+        {items.map((item, index) => {
+          const body = (
+            <>
+              <Icon name={item.icon ?? 'truck'} />
               <span>
-                <RichText value={item.text} inline />
+                {item.title && <strong>{item.title}</strong>}
+                {item.text && <small>{item.text}</small>}
               </span>
-            )}
-          </li>
-        )
-      })}
-    </ul>
+            </>
+          )
+          return <li key={index}>{item.link ? <Link href={route(item.link, store)}>{body}</Link> : body}</li>
+        })}
+      </ul>
+    </Section>
   )
 }

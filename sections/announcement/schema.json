@@ -1,38 +1,50 @@
 {
-  "name": "Aviso",
+  "name": "Faixa de aviso",
   "icon": "megaphone",
   "pages": [],
   "groups": [
     "header"
   ],
+  "limit": 1,
   "settings": [
     {
-      "id": "text",
-      "type": "text",
-      "label": "Texto",
-      "help": "Vazio, mostra as condições de pagamento da loja.",
-      "placeholder": "Frete grátis acima de R$ 299"
-    },
-    {
-      "id": "link",
-      "type": "url",
-      "label": "Link"
+      "id": "items",
+      "type": "list",
+      "label": "Avisos",
+      "help": "Sem avisos, a faixa mostra as condições de pagamento da loja, como o desconto no Pix e as parcelas sem juros.",
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 3,
+      "default": []
     },
     {
       "id": "only_home",
       "type": "boolean",
-      "label": "Só na home",
+      "label": "Só na página inicial",
       "default": false
     },
     {
       "id": "background",
       "type": "color",
-      "label": "Cor de fundo"
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
     },
     {
-      "id": "color",
+      "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

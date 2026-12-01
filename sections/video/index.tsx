@@ -1,24 +1,21 @@
-import { Video } from '@yampi/store-components/video'
-import { EXAMPLE_IMAGE, Hint, type Props } from '../../src/shared'
+import { youtubeId } from '@yampi/store-components/lib/format'
+import { Video as Player } from '@yampi/store-components/video'
+import { Hint, Section, type Props } from '../../src/shared'
 
-export default function VideoSection({ settings, preview }: Props) {
-  if (!settings.url)
-    return (
-      preview && (
-        <section className="section video-section">
-          {settings.title && <h2>{settings.title}</h2>}
-          <div className="video-example">
-            <img src={EXAMPLE_IMAGE} alt="" />
-          </div>
-          <Hint>Cole o endereço de um vídeo do YouTube ou do Vimeo no campo da seção.</Hint>
-        </section>
-      )
-    )
+export default function Video({ settings, preview }: Props) {
+  if (!settings.url || !youtubeId(settings.url)) return preview && <Hint>Cole o endereço de um vídeo do YouTube.</Hint>
 
   return (
-    <section className="section video-section">
-      {settings.title && <h2>{settings.title}</h2>}
-      <Video url={settings.url} title={settings.title ?? ''} />
-    </section>
+    <Section name="video" settings={settings} label={settings.title || 'Vídeo'} attrs={{ 'data-layout': settings.layout }}>
+      <div className="watch">
+        {(settings.title || settings.text) && (
+          <div className="watch-text">
+            {settings.title && <h2>{settings.title}</h2>}
+            {settings.text && <p>{settings.text}</p>}
+          </div>
+        )}
+        <Player url={settings.url} title={settings.title || 'Vídeo'} sizes="(min-width: 900px) 60vw, 100vw" />
+      </div>
+    </Section>
   )
 }

@@ -5,8 +5,16 @@ import theme from '../styles/theme.css'
 import { Page, PageSections } from './page'
 
 const css = fonts + theme
+const FONTS = [
+  ['Bricolage', 'bricolage-latin'],
+  ['Figtree', 'figtree-latin'],
+  ['Sofia', 'sofia-condensed-latin'],
+]
 
-const PRELOAD = '</_yampi/tema/fonts/78eb2d37ccba2007-s.p.00r2o6pv87vbs.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin'
+const preload = ({ font_title, font_text, font_price }: Model['settings']) =>
+  FONTS.filter(([family]) => [font_title, font_text, font_price].some((value) => String(value).includes(family)))
+    .map(([, file]) => `</_yampi/tema/fonts/${file}.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin`)
+    .join(', ')
 
 export default {
   async fetch(request) {
@@ -17,6 +25,7 @@ export default {
     const model = await request.json<Model>()
     if (pathname === '/render-section') return new Response(await renderToReadableStream(<PageSections model={model} />), { headers: { 'content-type': 'text/html; charset=utf-8' } })
     const stream = await renderToReadableStream(<Page model={model} />)
-    return new Response(stream, { headers: { 'content-type': 'text/html; charset=utf-8', link: PRELOAD } })
+    const link = preload(model.settings)
+    return new Response(stream, { headers: { 'content-type': 'text/html; charset=utf-8', ...(link && { link }) } })
   },
 } satisfies ExportedHandler

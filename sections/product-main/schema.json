@@ -46,8 +46,7 @@
       "type": "text",
       "label": "Texto do botão de compra",
       "group": "Compra",
-      "placeholder": "Adicionar à sacola",
-      "default": "Adicionar à sacola"
+      "default": "Comprar"
     },
     {
       "id": "low_stock",
@@ -59,6 +58,113 @@
       "max": 20,
       "step": 1,
       "default": 5
+    },
+    {
+      "id": "trust",
+      "type": "list",
+      "label": "Garantias da compra",
+      "group": "Compra",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete e entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão e parcelas",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "refresh",
+              "label": "Troca e devolução",
+              "image": "/icons/refresh.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Compra segura",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Site protegido",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
+            },
+            {
+              "value": "store",
+              "label": "Retirada na loja",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Entrega rápida",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente e brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "box",
+              "label": "Embalagem",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
+            }
+          ],
+          "display": "images",
+          "default": "shield"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "max": 4,
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Frete e prazo calculados no carrinho"
+        },
+        {
+          "icon": "refresh",
+          "text": "Até 7 dias para trocar ou devolver"
+        },
+        {
+          "icon": "lock",
+          "text": "Compra protegida, com pagamento seguro"
+        }
+      ]
     },
     {
       "id": "show_kits",
@@ -75,18 +181,18 @@
       "default": true
     },
     {
-      "id": "description_open",
+      "id": "show_specifications",
       "type": "boolean",
-      "label": "Descrição aberta",
+      "label": "Ficha técnica",
       "group": "Conteúdo",
       "default": true
     },
     {
-      "id": "show_specifications",
-      "type": "boolean",
-      "label": "Detalhes",
+      "id": "specifications_title",
+      "type": "text",
+      "label": "Título da ficha técnica",
       "group": "Conteúdo",
-      "default": true
+      "default": "Ficha técnica"
     },
     {
       "id": "show_shipping",

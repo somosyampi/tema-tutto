@@ -1,0 +1,106 @@
+{
+  "name": "Compre por faixa de preço",
+  "icon": "tag",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Compre por faixa de preço"
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "label": "Subtítulo",
+      "default": "Ache o presente certo para o seu bolso"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Faixas",
+      "help": "Cada faixa leva a uma coleção com os produtos daquele preço. Faixa sem coleção não aparece.",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Faixa",
+          "placeholder": "Até R$ 99"
+        },
+        {
+          "id": "caption",
+          "type": "text",
+          "label": "Legenda"
+        },
+        {
+          "id": "collection",
+          "type": "collection",
+          "label": "Coleção",
+          "products": 3
+        }
+      ],
+      "max": 6,
+      "default": [
+        {
+          "label": "Até R$ 49",
+          "caption": "Lembrancinhas e acessórios"
+        },
+        {
+          "label": "Até R$ 99",
+          "caption": "Presentes que agradam"
+        },
+        {
+          "label": "Até R$ 199",
+          "caption": "Para a casa e a família"
+        },
+        {
+          "label": "Acima de R$ 200",
+          "caption": "Os mais desejados"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "etiquetas",
+          "label": "Etiquetas"
+        },
+        {
+          "value": "fotos",
+          "label": "Blocos com fotos"
+        }
+      ],
+      "default": "etiquetas"
+    },
+    {
+      "id": "tint",
+      "type": "color",
+      "label": "Cor das etiquetas",
+      "group": "Cores",
+      "help": "Vazio, a cor de destaque de ofertas."
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

@@ -11,33 +11,8 @@
       "type": "text",
       "label": "Título",
       "group": "Topo",
-      "default": "Resultados para “{busca}”",
-      "help": "{busca} vira o termo buscado."
-    },
-    {
-      "id": "title_align",
-      "type": "select",
-      "label": "Alinhamento do título",
-      "group": "Topo",
-      "display": "buttons",
-      "options": [
-        {
-          "value": "left",
-          "label": "Esquerda"
-        },
-        {
-          "value": "center",
-          "label": "Centro"
-        }
-      ],
-      "default": "center"
-    },
-    {
-      "id": "show_breadcrumbs",
-      "type": "boolean",
-      "label": "Trilha de navegação",
-      "group": "Topo",
-      "default": true
+      "help": "{busca} vira o termo buscado.",
+      "default": "Resultados para “{busca}”"
     },
     {
       "id": "show_count",
@@ -51,43 +26,28 @@
       "type": "number",
       "label": "Produtos por linha no computador",
       "group": "Produtos",
-      "min": 2,
-      "max": 5,
+      "help": "Com a barra lateral de filtros, até 4.",
+      "min": 3,
+      "max": 6,
       "step": 1,
-      "default": 3
+      "default": 5
     },
     {
       "id": "columns_mobile",
-      "type": "number",
+      "type": "select",
       "label": "Produtos por linha no celular",
       "group": "Produtos",
-      "min": 1,
-      "max": 2,
-      "step": 1,
-      "default": 2
-    },
-    {
-      "id": "filters",
-      "type": "select",
-      "label": "Filtros",
-      "group": "Filtros",
-      "display": "buttons",
       "options": [
         {
-          "value": "sidebar",
-          "label": "Na lateral"
+          "value": 1,
+          "label": "1"
         },
         {
-          "value": "drawer",
-          "label": "Num painel"
-        },
-        {
-          "value": "hidden",
-          "label": "Esconder"
+          "value": 2,
+          "label": "2"
         }
       ],
-      "default": "sidebar",
-      "help": "No celular, os filtros abrem sempre num painel."
+      "default": 2
     },
     {
       "id": "sort_best_sellers",
@@ -127,29 +87,35 @@
     {
       "id": "empty_text",
       "type": "text",
-      "label": "Mensagem",
+      "label": "Texto",
       "group": "Sem resultados",
-      "default": "Nenhuma peça encontrada para “{busca}”."
+      "default": "Não encontramos nada para “{busca}”."
+    },
+    {
+      "id": "empty_hint",
+      "type": "text",
+      "label": "Dica",
+      "group": "Sem resultados",
+      "default": "Confira a ortografia ou busque por um termo mais geral."
     },
     {
       "id": "show_popular",
       "type": "boolean",
-      "label": "Sugerir os mais buscados",
+      "label": "Mais buscados",
       "group": "Sem resultados",
-      "default": true,
-      "help": "Os termos mais buscados da loja, também na busca curta demais."
+      "default": true
     },
     {
       "id": "popular_title",
       "type": "text",
-      "label": "Título das sugestões",
+      "label": "Título dos mais buscados",
       "group": "Sem resultados",
       "default": "Os mais buscados"
     },
     {
       "id": "short_text",
       "type": "text",
-      "label": "Mensagem",
+      "label": "Texto",
       "group": "Busca curta",
       "default": "Digite ao menos 2 letras para buscar."
     }

@@ -1,6 +1,6 @@
 {
   "name": "Depoimentos",
-  "icon": "stars",
+  "icon": "comment",
   "pages": [
     "home",
     "product",
@@ -13,7 +13,7 @@
       "id": "title",
       "type": "text",
       "label": "Título",
-      "default": "Quem comprou, recomenda"
+      "default": "Quem comprou recomenda"
     },
     {
       "id": "reviews",
@@ -22,13 +22,34 @@
       "max": 12
     },
     {
-      "id": "visible",
-      "type": "number",
-      "label": "Visíveis por vez",
-      "min": 1,
-      "max": 4,
-      "step": 1,
-      "default": 4
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "carrossel",
+          "label": "Carrossel"
+        },
+        {
+          "value": "grade",
+          "label": "Grade"
+        }
+      ],
+      "default": "carrossel"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

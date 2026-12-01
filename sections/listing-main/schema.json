@@ -1,29 +1,11 @@
 {
-  "name": "Vitrine",
+  "name": "Listagem",
   "icon": "collections-grid",
   "pages": [
     "listing"
   ],
   "static": true,
   "settings": [
-    {
-      "id": "title_align",
-      "type": "select",
-      "label": "Alinhamento do título",
-      "group": "Topo",
-      "display": "buttons",
-      "options": [
-        {
-          "value": "left",
-          "label": "Esquerda"
-        },
-        {
-          "value": "center",
-          "label": "Centro"
-        }
-      ],
-      "default": "center"
-    },
     {
       "id": "show_breadcrumbs",
       "type": "boolean",
@@ -41,53 +23,37 @@
     {
       "id": "show_subcategories",
       "type": "boolean",
-      "label": "Atalhos para as subcategorias",
+      "label": "Subcategorias",
       "group": "Topo",
-      "default": true,
-      "help": "Nas páginas de categoria que têm subcategorias."
+      "default": true
     },
     {
       "id": "columns",
       "type": "number",
       "label": "Produtos por linha no computador",
       "group": "Produtos",
-      "min": 2,
-      "max": 5,
+      "help": "Com a barra lateral de filtros, até 4.",
+      "min": 3,
+      "max": 6,
       "step": 1,
-      "default": 3
+      "default": 5
     },
     {
       "id": "columns_mobile",
-      "type": "number",
+      "type": "select",
       "label": "Produtos por linha no celular",
       "group": "Produtos",
-      "min": 1,
-      "max": 2,
-      "step": 1,
-      "default": 2
-    },
-    {
-      "id": "filters",
-      "type": "select",
-      "label": "Filtros",
-      "group": "Filtros",
-      "display": "buttons",
       "options": [
         {
-          "value": "sidebar",
-          "label": "Na lateral"
+          "value": 1,
+          "label": "1"
         },
         {
-          "value": "drawer",
-          "label": "Num painel"
-        },
-        {
-          "value": "hidden",
-          "label": "Esconder"
+          "value": 2,
+          "label": "2"
         }
       ],
-      "default": "sidebar",
-      "help": "No celular, os filtros abrem sempre num painel."
+      "default": 2
     },
     {
       "id": "sort_best_sellers",
@@ -127,10 +93,9 @@
     {
       "id": "show_description",
       "type": "boolean",
-      "label": "Descrição da categoria ou coleção",
+      "label": "Descrição da categoria",
       "group": "Descrição",
-      "default": true,
-      "help": "No fim da primeira página."
+      "default": true
     }
   ]
 }

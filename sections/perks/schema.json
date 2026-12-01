@@ -9,14 +9,14 @@
     "page"
   ],
   "groups": [
+    "header",
     "footer"
   ],
   "settings": [
     {
       "id": "items",
       "type": "list",
-      "label": "Itens",
-      "max": 12,
+      "label": "Benefícios",
       "fields": [
         {
           "id": "icon",
@@ -24,137 +24,159 @@
           "label": "Ícone",
           "options": [
             {
-              "value": "money",
-              "label": "Desconto / Preço",
-              "image": "/icons/money.svg"
+              "value": "truck",
+              "label": "Frete e entrega",
+              "image": "/icons/truck.svg"
             },
             {
-              "value": "star-rating",
-              "label": "Favorito / Qualidade",
-              "image": "/icons/star-rating.svg"
-            },
-            {
-              "value": "shipment",
-              "label": "Frete / Entrega",
-              "image": "/icons/shipment.svg"
-            },
-            {
-              "value": "billet",
-              "label": "Pagamento boleto",
-              "image": "/icons/billet.svg"
-            },
-            {
-              "value": "credit-card",
-              "label": "Pagamento cartão",
-              "image": "/icons/credit-card.svg"
+              "value": "card",
+              "label": "Cartão e parcelas",
+              "image": "/icons/card.svg"
             },
             {
               "value": "pix",
-              "label": "Pagamento pix",
+              "label": "Pix",
               "image": "/icons/pix.svg"
             },
             {
-              "value": "clock",
-              "label": "Prazo / Tempo",
-              "image": "/icons/clock.svg"
+              "value": "refresh",
+              "label": "Troca e devolução",
+              "image": "/icons/refresh.svg"
             },
             {
-              "value": "gift",
-              "label": "Presente / Brinde",
-              "image": "/icons/gift.svg"
-            },
-            {
-              "value": "package",
-              "label": "Produto / Embalagem",
-              "image": "/icons/package.svg"
+              "value": "shield",
+              "label": "Compra segura",
+              "image": "/icons/shield.svg"
             },
             {
               "value": "lock",
-              "label": "Segurança",
+              "label": "Site protegido",
               "image": "/icons/lock.svg"
             },
             {
-              "value": "support",
-              "label": "Suporte / Atendimento",
-              "image": "/icons/support.svg"
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
             },
             {
-              "value": "refresh",
-              "label": "Troca / Devolução",
-              "image": "/icons/refresh.svg"
+              "value": "store",
+              "label": "Retirada na loja",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Entrega rápida",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente e brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "box",
+              "label": "Embalagem",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
             }
           ],
-          "display": "images"
+          "display": "images",
+          "default": "truck"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
         },
         {
           "id": "text",
-          "type": "richtext",
-          "label": "Texto"
+          "type": "text",
+          "label": "Texto",
+          "help": "{parcelas} e {pix} viram as parcelas sem juros e o desconto no Pix da loja; sem eles, a linha some."
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
         }
       ],
+      "max": 6,
       "default": [
         {
-          "icon": "shipment",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Envio rápido e garantido",
-                  "bold": true
-                },
-                {
-                  "text": ", para todo Brasil"
-                }
-              ]
-            }
-          ]
+          "icon": "truck",
+          "title": "Entrega para todo o Brasil",
+          "text": "Calcule o frete no carrinho"
         },
         {
-          "icon": "credit-card",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Parcele suas compras",
-                  "bold": true
-                },
-                {
-                  "text": " com cartão de crédito"
-                }
-              ]
-            }
-          ]
+          "icon": "card",
+          "title": "Parcele no cartão",
+          "text": "Em até {parcelas}x sem juros"
         },
         {
-          "icon": "lock",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Loja confiável",
-                  "bold": true
-                },
-                {
-                  "text": " com tecnologia segura"
-                }
-              ]
-            }
-          ]
+          "icon": "pix",
+          "title": "Pague com Pix",
+          "text": "{pix}% de desconto à vista"
+        },
+        {
+          "icon": "refresh",
+          "title": "Troca e devolução",
+          "text": "Até 7 dias após o recebimento"
         }
       ]
     },
     {
+      "id": "layout",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "faixa",
+          "label": "Faixa"
+        },
+        {
+          "value": "cartoes",
+          "label": "Cartões"
+        },
+        {
+          "value": "destaque",
+          "label": "Faixa colorida"
+        }
+      ],
+      "default": "faixa"
+    },
+    {
       "id": "icon_color",
       "type": "color",
-      "label": "Cor dos ícones"
+      "label": "Cor dos ícones",
+      "group": "Cores"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
     },
     {
       "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

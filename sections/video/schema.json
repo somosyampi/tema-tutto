@@ -15,9 +15,44 @@
       "label": "Título"
     },
     {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto"
+    },
+    {
       "id": "url",
       "type": "url",
-      "label": "Link do vídeo no YouTube"
+      "label": "Endereço do vídeo no YouTube"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "largo",
+          "label": "Vídeo largo"
+        },
+        {
+          "value": "lado",
+          "label": "Texto ao lado"
+        }
+      ],
+      "default": "lado"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

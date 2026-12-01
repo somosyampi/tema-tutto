@@ -1,6 +1,6 @@
 {
   "name": "Avaliações e dúvidas",
-  "icon": "comment",
+  "icon": "stars",
   "pages": [
     "product"
   ],
@@ -9,10 +9,9 @@
     {
       "id": "visible",
       "type": "number",
-      "label": "Avaliações visíveis",
-      "help": "As outras aparecem ao pedir para ver mais.",
-      "min": 1,
-      "max": 12,
+      "label": "Avaliações antes do \"ver mais\"",
+      "min": 0,
+      "max": 20,
       "step": 1,
       "default": 4
     }

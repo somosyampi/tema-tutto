@@ -13,22 +13,44 @@
       "id": "banners",
       "type": "banners",
       "label": "Banners",
-      "max": 3
+      "max": 4
     },
     {
-      "id": "mosaic",
-      "type": "boolean",
-      "label": "Mosaico",
-      "default": false
+      "id": "mobile",
+      "type": "select",
+      "label": "No celular",
+      "options": [
+        {
+          "value": "rolar",
+          "label": "Lado a lado, rolando"
+        },
+        {
+          "value": "pilha",
+          "label": "Um embaixo do outro"
+        }
+      ],
+      "default": "rolar"
     },
     {
-      "id": "flip",
-      "type": "boolean",
-      "label": "Inverter o mosaico",
-      "visible_if": {
-        "mosaic": true
-      },
-      "default": false
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
     }
   ]
 }

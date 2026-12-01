@@ -15,7 +15,8 @@ function sources(src: string, sizes?: string) {
   // O redimensionador da plataforma só aceita fotos da Yampi: arquivo do tema e capa do YouTube vão como estão.
   if (!/^https:\/\/[^/]+\.yampi\.me\//.test(src)) return { srcSet: undefined, src, sizes: undefined }
   const fractions = [...(sizes ?? '').matchAll(/(\d+)vw/g)].map((match) => Number(match[1]) / 100)
-  const widths = fractions.length ? WIDTHS.filter((width) => width >= 640 * Math.min(...fractions)) : WIDTHS
+  // ponytail: larguras até 2400 px vezes a maior fração do `sizes`, a tela de um celular de densidade 3; numa tela grande de densidade 2, um `sizes` de fração única pode pedir uma foto um pouco menor que a ideal.
+  const widths = fractions.length ? WIDTHS.filter((width, index) => width >= 640 * Math.min(...fractions) && (width <= 2400 * Math.max(...fractions) || index === 0)) : WIDTHS
   return { srcSet: widths.map((width) => `${resized(src, width)} ${width}w`).join(', '), src: resized(src, widths[widths.length - 1]), sizes }
 }
 

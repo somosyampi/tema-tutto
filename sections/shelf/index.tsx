@@ -1,39 +1,34 @@
-import { ProductGrid } from '@yampi/store-components/product-card'
+import type { Banner } from '@yampi/store-components/lib/home'
 import type { CollectionValue } from '@yampi/storefront-core/model'
-import { CARD_LABELS, CARD_SIZES, EXAMPLE_IMAGE, Hint, type Props } from '../../src/shared'
+import { cardOptions, ExampleCards, Products } from '../../src/card'
+import { Art, Head, Hint, Section, type Props } from '../../src/shared'
 
-function Example({ title }: { title: string | null }) {
-  return (
-    <section className="section">
-      <header className="section-head">
-        <h2>{title || 'Vitrine de coleção'}</h2>
-      </header>
-      <ul className="grid">
-        {[1, 2, 3, 4].map((id) => (
-          <li key={id} className="card">
-            <span className="card-media">
-              <img className="example" src={EXAMPLE_IMAGE} alt="" />
-            </span>
-            <span className="card-name">Produto da coleção</span>
-          </li>
-        ))}
-      </ul>
-      <Hint>Escolha uma coleção para mostrar os produtos dela.</Hint>
-    </section>
-  )
-}
-
-export default function Shelf({ settings, model, preview }: Props) {
+export default function Shelf({ settings, store, model, preview }: Props) {
   const collection = settings.collection as CollectionValue | null
-  if (!collection?.products.length) return preview && <Example title={settings.title} />
+  const products = (collection?.products ?? []).slice(0, settings.limit ?? 10)
+  const columns = Number(settings.columns) || 5
+  const banner = (settings.banner as Banner[])[0]
+
+  if (!collection || !products.length)
+    return (
+      preview && (
+        <Section name="shelf" settings={settings}>
+          <Head title={settings.title || 'Vitrine de produtos'} subtitle={settings.subtitle} />
+          <ExampleCards columns={columns} count={columns} />
+          <Hint>Escolha uma coleção para mostrar os produtos dela.</Hint>
+        </Section>
+      )
+    )
+
+  const title = settings.title || collection.name
 
   return (
-    <section className="section">
-      <header className="section-head">
-        <h2>{settings.title || collection.name}</h2>
-        <a href={`/${collection.slug}/l`}>Ver a coleção</a>
-      </header>
-      <ProductGrid products={collection.products} sizes={CARD_SIZES} quickBuy={model.settings.quick_buy !== false} labels={CARD_LABELS} />
-    </section>
+    <Section name="shelf" settings={settings} label={title}>
+      <Head title={title} subtitle={settings.subtitle} link={settings.link_label ? { label: settings.link_label, href: `/colecao/${collection.slug}` } : null} />
+      <div className="shelf" data-art={banner ? '' : undefined}>
+        {banner && <Art banner={banner} store={store} sizes="(min-width: 1000px) 260px, 1px" className="shelf-art" />}
+        <Products products={products} options={cardOptions(model)} columns={banner ? Math.max(3, columns - 1) : columns} layout={settings.layout} />
+      </div>
+    </Section>
   )
 }

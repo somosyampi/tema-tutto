@@ -8,10 +8,12 @@
     "search",
     "page"
   ],
-  "groups": [
-    "footer"
-  ],
   "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título"
+    },
     {
       "id": "text",
       "type": "richtext",
@@ -21,7 +23,7 @@
           "type": "paragraph",
           "children": [
             {
-              "text": "Use este espaço para contar a história da sua marca, explicar como funcionam as trocas ou dar um recado aos seus clientes."
+              "text": "Use este espaço para apresentar a loja, contar o que ela vende de diferente ou explicar uma campanha."
             }
           ]
         }
@@ -31,38 +33,48 @@
       "id": "align",
       "type": "select",
       "label": "Alinhamento",
-      "display": "buttons",
-      "default": "center",
+      "group": "Layout",
       "options": [
         {
           "value": "left",
-          "label": "Esquerda"
+          "label": "À esquerda"
         },
         {
           "value": "center",
-          "label": "Centro"
+          "label": "Centralizado"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "estreito",
+          "label": "Estreito"
         },
         {
-          "value": "right",
-          "label": "Direita"
+          "value": "largo",
+          "label": "Largo"
         }
-      ]
+      ],
+      "default": "largo"
     },
     {
-      "id": "narrow",
-      "type": "boolean",
-      "label": "Largura reduzida",
-      "default": true
-    },
-    {
-      "id": "background_color",
+      "id": "background",
       "type": "color",
-      "label": "Cor de fundo"
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
     },
     {
       "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }
