@@ -1,0 +1,23 @@
+{
+  "name": "Vídeo",
+  "icon": "youtube",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título"
+    },
+    {
+      "id": "url",
+      "type": "url",
+      "label": "Link do vídeo no YouTube"
+    }
+  ]
+}

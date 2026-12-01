@@ -1,0 +1,9 @@
+{
+  "name": "Conteúdo",
+  "icon": "document-lines",
+  "pages": [
+    "page"
+  ],
+  "static": true,
+  "settings": []
+}

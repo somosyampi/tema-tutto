@@ -1,0 +1,25 @@
+{
+  "name": "Vitrine de coleção",
+  "icon": "collections-grid",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "help": "Vazio, vale o nome da coleção."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção",
+      "products": 4
+    }
+  ]
+}

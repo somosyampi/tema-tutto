@@ -1,0 +1,7 @@
+{
+  "name": "prova-tema-tutto",
+  "main": "dist/worker.js",
+  "no_bundle": true,
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./dist/assets" }
+}

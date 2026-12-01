@@ -1,0 +1,16 @@
+{
+  "name": "Produtos relacionados",
+  "icon": "collections-grid",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Você também pode gostar"
+    }
+  ]
+}

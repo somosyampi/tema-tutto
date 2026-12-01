@@ -1,0 +1,38 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "default": true
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Buscar"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao clicar no campo",
+      "group": "Busca",
+      "default": true
+    }
+  ]
+}

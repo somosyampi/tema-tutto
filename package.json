@@ -1,0 +1,22 @@
+{
+  "name": "tema-tutto",
+  "version": "1.0.0",
+  "description": "O Tutto, tema da Yampi para magazines e lojas de departamentos.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "storefront-core-build . dist"
+  },
+  "dependencies": {
+    "@yampi/store-components": "github:somosyampi/store-components#v0.3.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "peerDependencies": {
+    "@yampi/storefront-core": "^0.18.0"
+  },
+  "devDependencies": {
+    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.18.0"
+  }
+}

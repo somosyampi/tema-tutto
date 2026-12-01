@@ -1,0 +1,16 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 6
+    }
+  ]
+}

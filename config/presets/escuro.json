@@ -1,0 +1,13 @@
+{
+  "name": "Escuro",
+  "settings": {
+    "paper": "#14120f",
+    "stone": "#201c18",
+    "ink": "#f3efe8",
+    "muted": "#b5ada2",
+    "line": "#36312b",
+    "sale": "#e48a74",
+    "save": "#8fc59b",
+    "logo_filter": "brightness(0) invert(1)"
+  }
+}

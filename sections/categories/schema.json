@@ -1,0 +1,44 @@
+{
+  "name": "Categorias",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Compre por categoria"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Categorias",
+      "max": 12,
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem",
+          "help": "Vazio, vale a capa da categoria."
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "type": "boolean",
+      "label": "Mostrar os nomes",
+      "default": true
+    }
+  ]
+}

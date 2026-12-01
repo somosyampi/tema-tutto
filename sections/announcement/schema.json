@@ -1,0 +1,38 @@
+{
+  "name": "Aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "settings": [
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "help": "Vazio, mostra as condições de pagamento da loja.",
+      "placeholder": "Frete grátis acima de R$ 299"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link"
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na home",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo"
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto"
+    }
+  ]
+}

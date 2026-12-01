@@ -1,0 +1,160 @@
+{
+  "name": "Benefícios",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "groups": [
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Itens",
+      "max": 12,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "money",
+              "label": "Desconto / Preço",
+              "image": "/icons/money.svg"
+            },
+            {
+              "value": "star-rating",
+              "label": "Favorito / Qualidade",
+              "image": "/icons/star-rating.svg"
+            },
+            {
+              "value": "shipment",
+              "label": "Frete / Entrega",
+              "image": "/icons/shipment.svg"
+            },
+            {
+              "value": "billet",
+              "label": "Pagamento boleto",
+              "image": "/icons/billet.svg"
+            },
+            {
+              "value": "credit-card",
+              "label": "Pagamento cartão",
+              "image": "/icons/credit-card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pagamento pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "package",
+              "label": "Produto / Embalagem",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Segurança",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "support",
+              "label": "Suporte / Atendimento",
+              "image": "/icons/support.svg"
+            },
+            {
+              "value": "refresh",
+              "label": "Troca / Devolução",
+              "image": "/icons/refresh.svg"
+            }
+          ],
+          "display": "images"
+        },
+        {
+          "id": "text",
+          "type": "richtext",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "shipment",
+          "text": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Envio rápido e garantido",
+                  "bold": true
+                },
+                {
+                  "text": ", para todo Brasil"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "credit-card",
+          "text": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Parcele suas compras",
+                  "bold": true
+                },
+                {
+                  "text": " com cartão de crédito"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "lock",
+          "text": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Loja confiável",
+                  "bold": true
+                },
+                {
+                  "text": " com tecnologia segura"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icon_color",
+      "type": "color",
+      "label": "Cor dos ícones"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto"
+    }
+  ]
+}

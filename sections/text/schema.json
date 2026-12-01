@@ -1,0 +1,68 @@
+{
+  "name": "Texto",
+  "icon": "text-box",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "groups": [
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Use este espaço para contar a história da sua marca, explicar como funcionam as trocas ou dar um recado aos seus clientes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "display": "buttons",
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        },
+        {
+          "value": "right",
+          "label": "Direita"
+        }
+      ]
+    },
+    {
+      "id": "narrow",
+      "type": "boolean",
+      "label": "Largura reduzida",
+      "default": true
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto"
+    }
+  ]
+}

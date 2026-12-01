@@ -1,0 +1,9 @@
+{
+  "name": "Compre junto",
+  "icon": "shirts-plus",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": []
+}

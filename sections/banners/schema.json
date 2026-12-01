@@ -1,0 +1,34 @@
+{
+  "name": "Banners",
+  "icon": "banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 3
+    },
+    {
+      "id": "mosaic",
+      "type": "boolean",
+      "label": "Mosaico",
+      "default": false
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Inverter o mosaico",
+      "visible_if": {
+        "mosaic": true
+      },
+      "default": false
+    }
+  ]
+}

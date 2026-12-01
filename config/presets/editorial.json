@@ -1,0 +1,25 @@
+{
+  "name": "Editorial",
+  "settings": {
+    "paper": "#fbf8f3",
+    "stone": "#efe8dd",
+    "ink": "#2b2118",
+    "muted": "#7a6a58",
+    "line": "#e3d9cb",
+    "sale": "#9c3d1c",
+    "save": "#4f6b3a",
+    "heading_case": "uppercase",
+    "heading_tracking": 6,
+    "heading_scale": 85,
+    "heading_leading": 114,
+    "subtitle_font": "var(--display)",
+    "subtitle_style": "italic",
+    "subtitle_size": 19,
+    "font_text": "Georgia",
+    "text_leading": 175,
+    "label_font": "var(--display)",
+    "label_tracking": 20,
+    "page_width": 1200,
+    "card_ratio": "3 / 4"
+  }
+}
