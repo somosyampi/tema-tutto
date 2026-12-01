@@ -229,7 +229,7 @@ function Section({ section, model }: { section: SectionModel; model: Model }) {
             quickBuy={quickBuy}
             settings={settings}
             empty={fill(settings.empty_text)}
-            after={popular}
+            after={model.listing.products.length ? null : popular}
           />
         )
       )
