@@ -6,7 +6,6 @@ const NEEDS: Record<string, number[]> = { destaque: [3, 5], quadrado: [4], colun
 export default function Mosaic({ settings, store, preview }: Props) {
   const banners: Banner[] = settings.banners.length || !preview ? settings.banners : [1, 2, 3].map((id) => exampleBanner(-id, 600, 600))
   if (!banners.length) return null
-  // Com outro número de artes, a composição deixaria um espaço vazio: elas ficam lado a lado.
   const layout = NEEDS[settings.layout]?.includes(banners.length) ? settings.layout : 'linha'
   const big = layout === 'destaque' || layout === 'quadrado'
 
