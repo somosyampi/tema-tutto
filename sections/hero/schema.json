@@ -10,6 +10,7 @@
       "id": "banners",
       "type": "banners",
       "label": "Banners",
+      "help": "Arte de computador em 2000×1000 e de celular em 1080×1440.",
       "max": 6
     },
     {
@@ -36,7 +37,7 @@
       "id": "side",
       "type": "banners",
       "label": "Destaques ao lado",
-      "help": "Até duas artes, uma embaixo da outra, ao lado do carrossel no computador.",
+      "help": "Até duas artes de 1200×600, uma embaixo da outra ao lado do carrossel no computador.",
       "max": 2,
       "visible_if": {
         "layout": "destaques"

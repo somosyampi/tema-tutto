@@ -67,7 +67,7 @@
       "type": "banners",
       "label": "Banner ao lado",
       "group": "Layout",
-      "help": "Uma arte vertical, ao lado dos produtos, no computador.",
+      "help": "Uma arte vertical, de 800×1200, ao lado dos produtos, no computador.",
       "max": 1
     },
     {
