@@ -1,0 +1,75 @@
+{
+  "name": "Mosaico de campanhas",
+  "icon": "image-banner-marketing",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título"
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "help": "Um grande e dois menores pede 3 artes (ou 5); dois por dois, 4; três colunas, 3. Com outro número, as artes ficam lado a lado. O banner grande fica bem em 1600×920, e os menores, em 1200×600.",
+      "max": 5
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Composição",
+      "options": [
+        {
+          "value": "destaque",
+          "label": "Um grande e dois menores"
+        },
+        {
+          "value": "quadrado",
+          "label": "Dois por dois"
+        },
+        {
+          "value": "colunas",
+          "label": "Três colunas"
+        }
+      ],
+      "default": "destaque"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Grande à direita",
+      "default": false,
+      "visible_if": {
+        "layout": "destaque"
+      }
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    }
+  ]
+}

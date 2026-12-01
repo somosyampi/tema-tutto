@@ -1,0 +1,123 @@
+{
+  "name": "Resultados da busca",
+  "icon": "magnifying-glass",
+  "pages": [
+    "search"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Topo",
+      "help": "{busca} vira o termo buscado.",
+      "default": "Resultados para “{busca}”"
+    },
+    {
+      "id": "show_count",
+      "type": "boolean",
+      "label": "Quantidade de produtos",
+      "group": "Topo",
+      "default": true
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Produtos",
+      "help": "Com a barra lateral de filtros, até 4.",
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "id": "columns_mobile",
+      "type": "select",
+      "label": "Produtos por linha no celular",
+      "group": "Produtos",
+      "options": [
+        {
+          "value": 1,
+          "label": "1"
+        },
+        {
+          "value": 2,
+          "label": "2"
+        }
+      ],
+      "default": 2
+    },
+    {
+      "id": "sort_best_sellers",
+      "type": "boolean",
+      "label": "Mais vendidos",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_newest",
+      "type": "boolean",
+      "label": "Novidades",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_rating",
+      "type": "boolean",
+      "label": "Melhor avaliação",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_lowest_price",
+      "type": "boolean",
+      "label": "Menor preço",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_highest_price",
+      "type": "boolean",
+      "label": "Maior preço",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "empty_text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Sem resultados",
+      "default": "Não encontramos nada para “{busca}”."
+    },
+    {
+      "id": "empty_hint",
+      "type": "text",
+      "label": "Dica",
+      "group": "Sem resultados",
+      "default": "Confira a ortografia ou busque por um termo mais geral."
+    },
+    {
+      "id": "show_popular",
+      "type": "boolean",
+      "label": "Mais buscados",
+      "group": "Sem resultados",
+      "default": true
+    },
+    {
+      "id": "popular_title",
+      "type": "text",
+      "label": "Título dos mais buscados",
+      "group": "Sem resultados",
+      "default": "Os mais buscados"
+    },
+    {
+      "id": "short_text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Busca curta",
+      "default": "Digite ao menos 2 letras para buscar."
+    }
+  ]
+}

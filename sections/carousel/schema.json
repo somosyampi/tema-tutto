@@ -1,0 +1,69 @@
+{
+  "name": "Carrossel de imagens",
+  "icon": "carousel",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título"
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagens",
+      "max": 12
+    },
+    {
+      "id": "per_view",
+      "type": "select",
+      "label": "Imagens por vez no computador",
+      "options": [
+        {
+          "value": 2,
+          "label": "2"
+        },
+        {
+          "value": 3,
+          "label": "3"
+        },
+        {
+          "value": 4,
+          "label": "4"
+        },
+        {
+          "value": 5,
+          "label": "5"
+        }
+      ],
+      "default": 4
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    }
+  ]
+}

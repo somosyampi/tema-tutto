@@ -1,0 +1,56 @@
+{
+  "name": "Banners",
+  "icon": "banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 4
+    },
+    {
+      "id": "mobile",
+      "type": "select",
+      "label": "No celular",
+      "options": [
+        {
+          "value": "rolar",
+          "label": "Lado a lado, rolando"
+        },
+        {
+          "value": "pilha",
+          "label": "Um embaixo do outro"
+        }
+      ],
+      "default": "rolar"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    }
+  ]
+}

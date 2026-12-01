@@ -1,0 +1,142 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "question",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Perguntas frequentes"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "max": 20,
+      "default": [
+        {
+          "question": "Como calculo o frete e o prazo?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Informe o CEP no carrinho ou no checkout: o valor e o prazo de entrega aparecem antes do pagamento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Aceitamos as formas que aparecem no checkout, como cartão de crédito, Pix e boleto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Posso trocar ou devolver?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Sim. Você tem até 7 dias depois do recebimento para desistir da compra, como diz o Código de Defesa do Consumidor."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Como acompanho o meu pedido?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Depois da compra, você recebe por e-mail a confirmação e as atualizações de cada etapa da entrega."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "duas",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "coluna",
+          "label": "Uma coluna"
+        }
+      ],
+      "default": "duas"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

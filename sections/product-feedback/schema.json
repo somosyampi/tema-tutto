@@ -1,0 +1,19 @@
+{
+  "name": "Avaliações e dúvidas",
+  "icon": "stars",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "visible",
+      "type": "number",
+      "label": "Avaliações antes do \"ver mais\"",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 4
+    }
+  ]
+}

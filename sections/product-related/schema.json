@@ -1,0 +1,32 @@
+{
+  "name": "Produtos relacionados",
+  "icon": "collections-grid",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Quem viu este produto também viu"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "carrossel",
+          "label": "Carrossel"
+        },
+        {
+          "value": "grade",
+          "label": "Grade"
+        }
+      ],
+      "default": "carrossel"
+    }
+  ]
+}

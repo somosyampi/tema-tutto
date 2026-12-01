@@ -1,0 +1,109 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo de busca",
+      "group": "Busca",
+      "default": "O que você procura hoje?"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao clicar no campo",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "menu_label",
+      "type": "text",
+      "label": "Botão do menu",
+      "group": "Departamentos",
+      "default": "Todos os departamentos"
+    },
+    {
+      "id": "show_categories",
+      "type": "boolean",
+      "label": "Departamentos na barra",
+      "group": "Departamentos",
+      "help": "Os departamentos principais da loja, ao lado do botão do menu.",
+      "default": true
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Departamentos",
+      "default": true
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Atalhos",
+      "group": "Atalhos",
+      "help": "Aparecem na barra de departamentos e no menu. Os em destaque ganham a cor de ofertas, como \"Ofertas do dia\".",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "highlight",
+          "type": "boolean",
+          "label": "Em destaque",
+          "default": false
+        }
+      ],
+      "max": 8,
+      "default": []
+    },
+    {
+      "id": "featured_title",
+      "type": "text",
+      "label": "Título dos destaques no menu",
+      "group": "Atalhos",
+      "default": "Em destaque"
+    },
+    {
+      "id": "account_label",
+      "type": "text",
+      "label": "Texto da conta",
+      "group": "Conta",
+      "default": "Minha conta"
+    },
+    {
+      "id": "account_hint",
+      "type": "text",
+      "label": "Linha de cima da conta",
+      "group": "Conta",
+      "default": "Entre ou cadastre-se"
+    },
+    {
+      "id": "account_link",
+      "type": "url",
+      "label": "Link da conta",
+      "group": "Conta",
+      "help": "O endereço da área do cliente da loja. Vazio, o atalho não aparece."
+    }
+  ]
+}

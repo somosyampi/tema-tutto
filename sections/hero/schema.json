@@ -1,0 +1,47 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "help": "Arte de computador em 2000×1000 e de celular em 1080×1440.",
+      "max": 6
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "destaques",
+          "label": "Carrossel com destaques ao lado"
+        },
+        {
+          "value": "ponta",
+          "label": "De ponta a ponta"
+        },
+        {
+          "value": "contido",
+          "label": "Na largura do conteúdo"
+        }
+      ],
+      "default": "destaques"
+    },
+    {
+      "id": "side",
+      "type": "banners",
+      "label": "Destaques ao lado",
+      "help": "Até duas artes de 1200×600, uma embaixo da outra ao lado do carrossel no computador.",
+      "max": 2,
+      "visible_if": {
+        "layout": "destaques"
+      }
+    }
+  ]
+}

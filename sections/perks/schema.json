@@ -1,0 +1,203 @@
+{
+  "name": "Benefícios",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Benefícios",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete e entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão e parcelas",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "refresh",
+              "label": "Troca e devolução",
+              "image": "/icons/refresh.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Compra segura",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Site protegido",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
+            },
+            {
+              "value": "store",
+              "label": "Retirada na loja",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Entrega rápida",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente e brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "box",
+              "label": "Embalagem",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
+            }
+          ],
+          "display": "images",
+          "default": "truck"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto",
+          "help": "{parcelas} e {pix} viram as parcelas sem juros e o desconto no Pix da loja; sem eles, a linha some."
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 6,
+      "default": [
+        {
+          "icon": "truck",
+          "title": "Entrega para todo o Brasil",
+          "text": "Calcule o frete no carrinho"
+        },
+        {
+          "icon": "card",
+          "title": "Parcele no cartão",
+          "text": "Em até {parcelas}x sem juros"
+        },
+        {
+          "icon": "pix",
+          "title": "Pague com Pix",
+          "text": "{pix}% de desconto à vista"
+        },
+        {
+          "icon": "refresh",
+          "title": "Troca e devolução",
+          "text": "Até 7 dias após o recebimento"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "faixa",
+          "label": "Faixa"
+        },
+        {
+          "value": "cartoes",
+          "label": "Cartões"
+        },
+        {
+          "value": "destaque",
+          "label": "Faixa colorida"
+        }
+      ],
+      "default": "faixa"
+    },
+    {
+      "id": "icon_color",
+      "type": "color",
+      "label": "Cor dos ícones",
+      "group": "Cores"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

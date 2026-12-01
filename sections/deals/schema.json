@@ -1,0 +1,163 @@
+{
+  "name": "Ofertas do dia",
+  "icon": "clock",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Ofertas do dia"
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "label": "Subtítulo",
+      "default": "Preços especiais por tempo limitado"
+    },
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "Relógio",
+      "group": "Relógio",
+      "options": [
+        {
+          "value": "data",
+          "label": "Até uma data"
+        },
+        {
+          "value": "diaria",
+          "label": "Renova à meia-noite"
+        },
+        {
+          "value": "nenhum",
+          "label": "Sem relógio"
+        }
+      ],
+      "default": "data"
+    },
+    {
+      "id": "end",
+      "type": "text",
+      "label": "Fim da oferta",
+      "group": "Relógio",
+      "help": "Data e hora de Brasília, como 2026-12-24 23:59. Vazio, o relógio não aparece.",
+      "placeholder": "2026-12-24 23:59",
+      "visible_if": {
+        "mode": "data"
+      }
+    },
+    {
+      "id": "timer_label",
+      "type": "text",
+      "label": "Texto do relógio",
+      "group": "Relógio",
+      "default": "Termina em"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção",
+      "products": 15
+    },
+    {
+      "id": "limit",
+      "type": "number",
+      "label": "Quantos produtos",
+      "min": 2,
+      "max": 15,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "carrossel",
+          "label": "Carrossel"
+        },
+        {
+          "value": "grade",
+          "label": "Grade"
+        }
+      ],
+      "default": "carrossel"
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "faixa",
+          "label": "Faixa na cor de destaque"
+        },
+        {
+          "value": "painel",
+          "label": "Painel com o topo colorido"
+        }
+      ],
+      "default": "faixa"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "default": "Ver todas as ofertas"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

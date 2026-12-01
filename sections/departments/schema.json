@@ -1,0 +1,312 @@
+{
+  "name": "Departamentos",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Navegue por departamentos"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Departamentos",
+      "help": "Sem itens, a seção mostra os departamentos principais da loja, com ícones escolhidos pelo nome.",
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Nome",
+          "help": "Vazio, vale o nome da categoria."
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link",
+          "help": "Para levar a outro lugar que não a categoria."
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "auto",
+              "label": "Escolher pelo nome",
+              "image": "/icons/auto.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Ofertas",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "fridge",
+              "label": "Eletrodomésticos",
+              "image": "/icons/fridge.svg"
+            },
+            {
+              "value": "washer",
+              "label": "Lavanderia",
+              "image": "/icons/washer.svg"
+            },
+            {
+              "value": "blender",
+              "label": "Eletroportáteis",
+              "image": "/icons/blender.svg"
+            },
+            {
+              "value": "mobile",
+              "label": "Celulares",
+              "image": "/icons/mobile.svg"
+            },
+            {
+              "value": "laptop",
+              "label": "Informática",
+              "image": "/icons/laptop.svg"
+            },
+            {
+              "value": "tv",
+              "label": "TV e vídeo",
+              "image": "/icons/tv.svg"
+            },
+            {
+              "value": "gamepad",
+              "label": "Games",
+              "image": "/icons/gamepad.svg"
+            },
+            {
+              "value": "headphones",
+              "label": "Áudio",
+              "image": "/icons/headphones.svg"
+            },
+            {
+              "value": "camera",
+              "label": "Câmeras",
+              "image": "/icons/camera.svg"
+            },
+            {
+              "value": "fan",
+              "label": "Climatização",
+              "image": "/icons/fan.svg"
+            },
+            {
+              "value": "home",
+              "label": "Casa",
+              "image": "/icons/home.svg"
+            },
+            {
+              "value": "sofa",
+              "label": "Móveis",
+              "image": "/icons/sofa.svg"
+            },
+            {
+              "value": "bed",
+              "label": "Cama, mesa e banho",
+              "image": "/icons/bed.svg"
+            },
+            {
+              "value": "pan",
+              "label": "Cozinha",
+              "image": "/icons/pan.svg"
+            },
+            {
+              "value": "lamp",
+              "label": "Decoração",
+              "image": "/icons/lamp.svg"
+            },
+            {
+              "value": "plant",
+              "label": "Jardim",
+              "image": "/icons/plant.svg"
+            },
+            {
+              "value": "wrench",
+              "label": "Ferramentas",
+              "image": "/icons/wrench.svg"
+            },
+            {
+              "value": "car",
+              "label": "Automotivo",
+              "image": "/icons/car.svg"
+            },
+            {
+              "value": "perfume",
+              "label": "Beleza e perfumaria",
+              "image": "/icons/perfume.svg"
+            },
+            {
+              "value": "health",
+              "label": "Saúde",
+              "image": "/icons/health.svg"
+            },
+            {
+              "value": "shirt",
+              "label": "Moda",
+              "image": "/icons/shirt.svg"
+            },
+            {
+              "value": "shoe",
+              "label": "Calçados",
+              "image": "/icons/shoe.svg"
+            },
+            {
+              "value": "handbag",
+              "label": "Bolsas e acessórios",
+              "image": "/icons/handbag.svg"
+            },
+            {
+              "value": "watch",
+              "label": "Relógios",
+              "image": "/icons/watch.svg"
+            },
+            {
+              "value": "gem",
+              "label": "Joias",
+              "image": "/icons/gem.svg"
+            },
+            {
+              "value": "blocks",
+              "label": "Brinquedos",
+              "image": "/icons/blocks.svg"
+            },
+            {
+              "value": "baby",
+              "label": "Bebês",
+              "image": "/icons/baby.svg"
+            },
+            {
+              "value": "cart",
+              "label": "Mercado",
+              "image": "/icons/cart.svg"
+            },
+            {
+              "value": "wine",
+              "label": "Bebidas",
+              "image": "/icons/wine.svg"
+            },
+            {
+              "value": "paw",
+              "label": "Pet",
+              "image": "/icons/paw.svg"
+            },
+            {
+              "value": "ball",
+              "label": "Esporte e lazer",
+              "image": "/icons/ball.svg"
+            },
+            {
+              "value": "book",
+              "label": "Livros",
+              "image": "/icons/book.svg"
+            },
+            {
+              "value": "pencil",
+              "label": "Papelaria",
+              "image": "/icons/pencil.svg"
+            },
+            {
+              "value": "suitcase",
+              "label": "Viagem",
+              "image": "/icons/suitcase.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presentes",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "box",
+              "label": "Outros",
+              "image": "/icons/box.svg"
+            }
+          ],
+          "display": "images",
+          "default": "auto"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem",
+          "help": "No lugar do ícone."
+        }
+      ],
+      "max": 16
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Formato",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "circulos",
+          "label": "Círculos"
+        },
+        {
+          "value": "blocos",
+          "label": "Blocos"
+        },
+        {
+          "value": "cartoes",
+          "label": "Cartões"
+        }
+      ],
+      "default": "circulos"
+    },
+    {
+      "id": "tint",
+      "type": "color",
+      "label": "Cor dos círculos e blocos",
+      "group": "Cores",
+      "help": "Vazio, um tom claro do acento."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "compacto",
+          "label": "Compacto"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "amplo",
+          "label": "Amplo"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, vale a do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

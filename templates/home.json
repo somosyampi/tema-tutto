@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero"
+    },
+    {
+      "id": "departamentos",
+      "type": "departments"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks"
+    },
+    {
+      "id": "ofertas",
+      "type": "deals"
+    },
+    {
+      "id": "campanhas",
+      "type": "mosaic"
+    },
+    {
+      "id": "abas",
+      "type": "tabs"
+    },
+    {
+      "id": "faixas",
+      "type": "price-ranges"
+    },
+    {
+      "id": "mais-vendidos",
+      "type": "ranking"
+    },
+    {
+      "id": "vitrine",
+      "type": "shelf"
+    },
+    {
+      "id": "cupons",
+      "type": "coupons"
+    },
+    {
+      "id": "marcas",
+      "type": "brands"
+    },
+    {
+      "id": "banners",
+      "type": "banners"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    }
+  ]
+}

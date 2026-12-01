@@ -1,0 +1,218 @@
+{
+  "name": "Rodapé",
+  "icon": "footer",
+  "pages": [],
+  "groups": [
+    "footer"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "about",
+      "type": "textarea",
+      "label": "Sobre a loja",
+      "group": "Marca",
+      "help": "Vazio, vale a descrição da loja."
+    },
+    {
+      "id": "show_departments",
+      "type": "boolean",
+      "label": "Coluna de departamentos",
+      "group": "Colunas",
+      "default": true
+    },
+    {
+      "id": "departments_title",
+      "type": "text",
+      "label": "Título dos departamentos",
+      "group": "Colunas",
+      "default": "Departamentos"
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título das páginas da loja",
+      "group": "Colunas",
+      "default": "Institucional"
+    },
+    {
+      "id": "links_title",
+      "type": "text",
+      "label": "Título dos links",
+      "group": "Colunas",
+      "default": "Ajuda"
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Links",
+      "group": "Colunas",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 8,
+      "default": []
+    },
+    {
+      "id": "support_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "group": "Atendimento",
+      "default": "Atendimento"
+    },
+    {
+      "id": "hours",
+      "type": "text",
+      "label": "Horário de atendimento",
+      "group": "Atendimento",
+      "placeholder": "Segunda a sexta, das 9h às 18h"
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "group": "Atendimento",
+      "help": "Os contatos, o endereço e as redes vêm dos dados da loja.",
+      "default": true
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "group": "Atendimento",
+      "default": true
+    },
+    {
+      "id": "email",
+      "type": "boolean",
+      "label": "E-mail",
+      "group": "Atendimento",
+      "default": true
+    },
+    {
+      "id": "address",
+      "type": "boolean",
+      "label": "Endereço",
+      "group": "Atendimento",
+      "default": true
+    },
+    {
+      "id": "news_title",
+      "type": "text",
+      "label": "Título",
+      "group": "Newsletter",
+      "default": "Receba ofertas e novidades"
+    },
+    {
+      "id": "news_text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Newsletter",
+      "default": "Fique por dentro das promoções antes de todo mundo."
+    },
+    {
+      "id": "news_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Newsletter",
+      "default": "Quero receber"
+    },
+    {
+      "id": "news_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Newsletter",
+      "help": "Um formulário, um grupo do WhatsApp ou o perfil da loja. Vazio, leva ao WhatsApp da loja; sem os dois, o bloco não aparece."
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "group": "Selos",
+      "default": true
+    },
+    {
+      "id": "secure",
+      "type": "boolean",
+      "label": "Selo de site seguro",
+      "group": "Selos",
+      "help": "A loja é servida só por conexão segura (HTTPS).",
+      "default": true
+    },
+    {
+      "id": "seals",
+      "type": "list",
+      "label": "Outros selos",
+      "group": "Selos",
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem"
+        },
+        {
+          "id": "alt",
+          "type": "text",
+          "label": "Descrição"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 6
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "tiktok",
+      "type": "boolean",
+      "label": "TikTok",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "twitter",
+      "type": "boolean",
+      "label": "X (Twitter)",
+      "group": "Redes sociais",
+      "default": true
+    }
+  ]
+}
