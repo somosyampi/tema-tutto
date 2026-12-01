@@ -2138,10 +2138,6 @@ a.art:hover img {
 
 .hero-main {
   position: relative;
-  aspect-ratio: var(--ratio-m);
-  overflow: hidden;
-  border-radius: var(--r);
-  background: var(--c-surface);
 }
 
 .s-hero[data-layout='ponta'] .hero-main {
@@ -2150,13 +2146,29 @@ a.art:hover img {
 
 @media (min-width: 700px) {
   .hero-main {
+    overflow: hidden;
+    border-radius: var(--r);
+    background: var(--c-surface);
+  }
+
+  .hero-slides {
     aspect-ratio: var(--ratio);
+  }
+}
+
+@media (max-width: 699.98px) {
+  .hero-slides {
+    aspect-ratio: var(--ratio-m);
+    border-radius: var(--r);
+  }
+
+  .s-hero[data-layout='ponta'] .hero-slides {
+    border-radius: 0;
   }
 }
 
 .hero-slides {
   display: flex;
-  height: 100%;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
@@ -2188,12 +2200,20 @@ a.art:hover img {
 }
 
 .hero-dots {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
   display: flex;
+  justify-content: center;
   gap: 6px;
-  translate: -50% 0;
+  margin-top: 10px;
+}
+
+@media (min-width: 700px) {
+  .hero-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    margin: 0;
+    translate: -50% 0;
+  }
 }
 
 .hero-dots a,
@@ -2225,12 +2245,20 @@ a.art:hover img {
   }
 
   .hero-slides::scroll-marker-group {
-    position: absolute;
-    bottom: 12px;
-    left: 50%;
     display: flex;
+    justify-content: center;
     gap: 6px;
-    translate: -50% 0;
+    margin-top: 10px;
+  }
+
+  @media (min-width: 700px) {
+    .hero-slides::scroll-marker-group {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      margin: 0;
+      translate: -50% 0;
+    }
   }
 
   .hero-slides::scroll-button(*) {
@@ -2263,18 +2291,16 @@ a.art:hover img {
 
 .hero-side {
   display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: var(--gap);
 }
 
 .hero-side .art {
   border-radius: var(--r);
-  aspect-ratio: 1;
 }
 
 @media (min-width: 700px) {
-  .hero-side .art {
-    aspect-ratio: 16 / 9;
+  .hero-side {
+    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -2297,10 +2323,6 @@ a.art:hover img {
   .hero-side {
     grid-template-columns: none;
     grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
-  }
-
-  .hero-side .art {
-    aspect-ratio: auto;
   }
 
   .s-hero[data-layout='destaques'] {
@@ -3076,22 +3098,10 @@ a.art:hover img {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.mosaic[data-layout='quadrado'] {
-  grid-template-columns: 1fr 1fr;
-}
-
-.mosaic[data-layout='destaque'] {
-  grid-template-columns: 1fr 1fr;
-}
-
-.mosaic[data-layout='destaque'] > :first-child {
-  grid-column: 1 / -1;
-}
-
 @media (min-width: 700px) {
   .mosaic[data-layout='destaque'],
   .mosaic[data-layout='quadrado'] {
-    height: clamp(340px, 36vw, 500px);
+    height: clamp(220px, 36vw, 500px);
   }
 
   .mosaic[data-layout='destaque'] {
@@ -3118,6 +3128,7 @@ a.art:hover img {
   }
 
   .mosaic[data-layout='quadrado'] {
+    grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
   }
 }
@@ -3131,15 +3142,6 @@ a.art:hover img {
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
-  }
-
-  .mosaic[data-layout='destaque'] .art,
-  .mosaic[data-layout='quadrado'] .art {
-    aspect-ratio: 1;
-  }
-
-  .mosaic[data-layout='destaque'] > :first-child {
-    aspect-ratio: 4 / 3;
   }
 }
 
