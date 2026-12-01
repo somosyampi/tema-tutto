@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,7 @@
       "Três estilos de cabeçalho, sacola, rodapé, card e filtros no editor"
     ],
     "changes": [
-      "Primeira versão do tema."
+      "A opção de esconder a trilha de navegação na listagem de produtos passou a funcionar."
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [

@@ -123,9 +123,9 @@ function Pagination({ state, pages, href }: { state: ListingState; pages: number
   )
 }
 
-type ViewProps = { listing: ListingPage; model: Model; settings: Settings; title: string; empty: ReactNode; crumbs?: boolean; after?: ReactNode }
+type ViewProps = { listing: ListingPage; model: Model; settings: Settings; title: string; empty: ReactNode; crumbs: boolean; after?: ReactNode }
 
-export function ListingView({ listing, model, settings, title, empty, crumbs = true, after }: ViewProps) {
+export function ListingView({ listing, model, settings, title, empty, crumbs, after }: ViewProps) {
   const style = (model.settings.listing_filters as string) ?? 'lateral'
   const found = listing.context === 'category' ? findCategory(model.store.categories, listing.slug) : null
   const parent = found?.parent ?? found?.category

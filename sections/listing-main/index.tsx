@@ -11,6 +11,7 @@ export default function ListingMain({ settings, model }: Props) {
       model={model}
       settings={settings}
       title={model.listing.title}
+      crumbs={settings.show_breadcrumbs}
       empty={
         <>
           <p>Nenhum produto por aqui ainda.</p>
