@@ -39,6 +39,12 @@ export function Countdown({ mode, end, label }: Props) {
 
   const target = deadline(mode, end, now ?? Date.now())
   if (target === null) return null
+  if ((now ?? Date.now()) >= target)
+    return (
+      <p className="timer" data-over="">
+        <span className="timer-over">Oferta encerrada</span>
+      </p>
+    )
   if (now === null) {
     const date = new Date(target - BRASILIA)
     return (
@@ -51,14 +57,7 @@ export function Countdown({ mode, end, label }: Props) {
     )
   }
 
-  const left = Math.max(0, Math.floor((target - now) / 1000))
-  if (left === 0)
-    return (
-      <p className="timer" data-over="">
-        <span className="timer-over">Oferta encerrada</span>
-      </p>
-    )
-
+  const left = Math.floor((target - now) / 1000)
   const days = Math.floor(left / 86_400)
   const units: [string, string][] = [
     ...(days > 0 ? [[String(days), days === 1 ? 'dia' : 'dias'] as [string, string]] : []),
