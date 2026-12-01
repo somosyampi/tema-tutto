@@ -23,7 +23,7 @@ export function getImageProps({ src, sizes, fill, priority, quality, unoptimized
   return { props: { decoding: 'async' as const, ...sources(src, sizesOf(sizes, rest.width, fill)), ...rest } }
 }
 
-export default function Image({ src, sizes, fill, priority, quality, unoptimized, placeholder, style, loading, fetchPriority, ...rest }: Props) {
+export default function Image({ src, sizes, fill, priority, quality, unoptimized, placeholder, style, loading = priority ? 'eager' : 'lazy', fetchPriority, ...rest }: Props) {
   const image = sources(src, sizesOf(sizes, rest.width, fill))
   if (loading === 'eager' || priority) preload(image.src, { as: 'image', imageSrcSet: image.srcSet, imageSizes: image.sizes, fetchPriority })
 
