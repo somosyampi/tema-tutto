@@ -208,7 +208,7 @@ function Section({ section, model }: { section: SectionModel; model: Model }) {
       )
     case 'search-main': {
       const term = model.page === 'listing' ? (model.listing.extra?.q ?? '') : ''
-      const fill = (text: string | null) => (text ?? '').replaceAll('{busca}', term)
+      const fill = (text: string | null) => (text ?? '').replaceAll('{busca}', () => term)
       const terms = model.page === 'search-empty' ? model.popular : model.page === 'listing' ? model.listing.popular : undefined
       const popular = settings.show_popular && terms?.length ? <Popular title={settings.popular_title} terms={terms} /> : null
       if (model.page === 'search-empty')
