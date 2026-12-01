@@ -317,7 +317,7 @@ function ProductContent({ store, product, siteUrl, settings }: { store: Store; p
         name={product.name}
         brand={settings.show_brand ? product.brand : undefined}
         images={product.images}
-        prices={product.prices}
+        prices={settings.show_installments ? product.prices : { ...product.prices, installments: undefined }}
         variations={product.variations}
         skus={product.skus}
         tiers={product.tiers}
