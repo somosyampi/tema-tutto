@@ -4600,6 +4600,11 @@ a.art:hover img {
   font-weight: 700;
 }
 
+.cashback-from {
+  color: var(--c-muted);
+  font-weight: 600;
+}
+
 .groups ul {
   display: flex;
   flex-wrap: wrap;
