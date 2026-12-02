@@ -3976,6 +3976,11 @@ a.art:hover img {
   font-size: 19px;
 }
 
+.filters-head .icon {
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
 .filters-selected {
   display: flex;
   flex-wrap: wrap;
@@ -3995,9 +4000,12 @@ a.art:hover img {
   font-weight: 700;
 }
 
-.filters-selected .icon {
+.filters-selected a:not(.filters-clear)::after {
   width: 14px;
   height: 14px;
+  background: currentColor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .filters-selected .filters-clear {
@@ -4005,12 +4013,17 @@ a.art:hover img {
   text-decoration: underline;
 }
 
-.filters-groups {
-  padding: 4px 20px;
+.filter {
+  margin: 0 20px;
+  border-bottom: 1px solid var(--c-line);
 }
 
-.filter {
-  border-bottom: 1px solid var(--c-line);
+.filter:first-of-type {
+  margin-top: 4px;
+}
+
+.filter:last-of-type {
+  margin-bottom: 4px;
 }
 
 .filter summary {
@@ -4022,13 +4035,17 @@ a.art:hover img {
   font-size: 15px;
 }
 
-.filter summary .icon {
+.filter summary::after {
+  flex: none;
   width: 18px;
   height: 18px;
+  background: currentColor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
   transition: rotate 0.2s;
 }
 
-.filter[open] summary .icon {
+.filter[open] summary::after {
   rotate: 180deg;
 }
 
@@ -4079,9 +4096,8 @@ a.art:hover img {
     0 0 0 4px var(--c-accent);
 }
 
-.filter-count {
+.filter .note {
   margin-left: auto;
-  color: var(--c-muted);
   font-size: 12px;
 }
 
@@ -4097,11 +4113,24 @@ a.art:hover img {
   width: min(100vw - 40px, 380px);
   height: 100dvh;
   max-height: none;
+  overflow-y: auto;
 }
 
-.filters:popover-open .filters-groups {
-  flex: 1;
-  overflow: auto;
+.filters:popover-open .filters-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--c-surface);
+}
+
+/* As sombras cobrem o que rola por baixo do botão: os grupos rolam com a gaveta inteira. */
+.filters:popover-open .filters-done {
+  position: sticky;
+  bottom: 20px;
+  margin-top: auto;
+  box-shadow:
+    0 -12px 0 var(--c-surface),
+    0 20px 0 var(--c-surface);
 }
 
 .filters::backdrop {
@@ -4157,10 +4186,14 @@ a.art:hover img {
     position: relative;
     inset: auto;
     z-index: 6;
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     width: auto;
     height: auto;
+    min-height: 42px;
     margin-bottom: 4px;
+    padding: 0 240px 0 0;
     overflow: visible;
     background: none;
   }
@@ -4171,19 +4204,14 @@ a.art:hover img {
   }
 
   .listing[data-filters='topo'] .filters-selected {
+    flex-basis: 100%;
+    margin-bottom: -8px;
     padding: 10px 0 0;
-  }
-
-  .listing[data-filters='topo'] .filters-groups {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    min-height: 42px;
-    padding: 0 240px 0 0;
   }
 
   .listing[data-filters='topo'] .filter {
     position: relative;
+    margin: 0;
     border: 0;
   }
 

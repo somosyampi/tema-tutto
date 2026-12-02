@@ -1,6 +1,7 @@
 import { Crumbs } from '@yampi/store-components/crumbs'
+import { FILTERS_ID, Filters } from '@yampi/store-components/filters'
 import { prose } from '@yampi/store-components/lib/format'
-import { listingHref, SORTS, toggleFilter, type ListingState, type Sort } from '@yampi/store-components/lib/routes'
+import { listingHref, SORTS, type ListingState, type Sort } from '@yampi/store-components/lib/routes'
 import type { Category } from '@yampi/store-components/lib/types'
 import type { ListingPage, Model } from '@yampi/storefront-core/model'
 import type { CSSProperties, ReactNode } from 'react'
@@ -10,7 +11,6 @@ import type { Settings } from './shared'
 import Link from './shims/link'
 
 const SORT_KEYS: Sort[] = ['best_sellers', 'newest', 'rating', 'lowest_price', 'highest_price']
-const FILTERS = 'filtros'
 
 const count = (total: number) => `${total.toLocaleString('pt-BR')} ${total === 1 ? 'produto' : 'produtos'}`
 
@@ -29,63 +29,6 @@ function pagesOf(page: number, pages: number) {
 }
 
 type Href = (next: ListingState) => string
-
-function Filters({ listing, style, href }: { listing: ListingPage; style: string; href: Href }) {
-  const { state, facets } = listing
-  const selected = facets.flatMap((group) => group.options.filter((option) => state.filters?.[group.param]?.includes(option.value)).map((option) => ({ group, option })))
-
-  return (
-    <aside id={FILTERS} popover="auto" className="filters" aria-label="Filtros">
-      <div className="filters-head">
-        <h2>Filtrar</h2>
-        <button className="icon-button" popoverTarget={FILTERS} popoverTargetAction="hide" aria-label="Fechar filtros">
-          <Icon name="close" />
-        </button>
-      </div>
-      {selected.length > 0 && (
-        <ul className="filters-selected">
-          {selected.map(({ group, option }) => (
-            <li key={group.param + option.value}>
-              <Link href={href(toggleFilter(state, group.param, option.value))} rel="nofollow" aria-label={`Remover filtro ${option.label}`}>
-                {option.label}
-                <Icon name="close" />
-              </Link>
-            </li>
-          ))}
-          <li>
-            <Link href={href({ sort_by: state.sort_by, page: 1 })} rel="nofollow" className="filters-clear">
-              Limpar filtros
-            </Link>
-          </li>
-        </ul>
-      )}
-      <div className="filters-groups">
-        {facets.map((group, index) => (
-          <details key={group.param + group.label} className="filter" name={style === 'topo' ? FILTERS : undefined} open={style !== 'topo' && index < 5}>
-            <summary>
-              {group.label}
-              <Icon name="down" />
-            </summary>
-            <ul>
-              {group.options.map((option) => (
-                <li key={option.value}>
-                  <Link href={href(toggleFilter(state, group.param, option.value))} rel="nofollow" aria-current={state.filters?.[group.param]?.includes(option.value) ? 'true' : undefined}>
-                    {option.color ? <span className="swatch" style={{ background: option.color }} /> : <span className="check" />}
-                    {option.label}
-                    {option.count !== undefined && <span className="filter-count">{option.count}</span>}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </details>
-        ))}
-      </div>
-      <button className="button filters-done" popoverTarget={FILTERS} popoverTargetAction="hide">
-        Ver {count(listing.total)}
-      </button>
-    </aside>
-  )
-}
 
 function Pagination({ state, pages, href }: { state: ListingState; pages: number; href: Href }) {
   return (
@@ -136,6 +79,7 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
   const filtering = Object.values(listing.state.filters ?? {}).flat().length
   const facets = listing.facets.length > 0
   const columns = Number(settings.columns) || 5
+  const done = `Ver ${count(listing.total)}`
 
   return (
     <div className="listing" data-filters={facets ? style : undefined} style={{ '--cols': columns, '--cols-m': Number(settings.columns_mobile) || 2 } as CSSProperties}>
@@ -161,7 +105,7 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
 
       <div className="listing-bar">
         {facets && (
-          <button className="filters-open" popoverTarget={FILTERS}>
+          <button className="filters-open" popoverTarget={FILTERS_ID}>
             <Icon name="menu" />
             Filtrar
             {filtering > 0 && <span className="count">{filtering}</span>}
@@ -187,7 +131,16 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
       </div>
 
       <div className="listing-body">
-        {facets && <Filters listing={listing} style={style} href={href} />}
+        <Filters
+          facets={listing.facets}
+          state={listing.state}
+          base={listing.base}
+          extra={listing.extra}
+          total={listing.total}
+          open={style === 'topo' ? 0 : 5}
+          exclusive={style === 'topo'}
+          labels={{ results_one: done, results_other: done }}
+        />
         <div className="listing-results">
           {listing.products.length > 0 ? <Products products={listing.products} options={cardOptions(model)} columns={columns} eager={4} label={title} /> : <div className="empty">{empty}</div>}
           {listing.pages > 1 && <Pagination state={listing.state} pages={listing.pages} href={href} />}
