@@ -3939,8 +3939,16 @@ a.art:hover img {
   margin-top: 20px;
 }
 
-.popular-title {
-  font-weight: 800;
+.popular .eyebrow {
+  font-size: inherit;
+}
+
+.popular .chips a::before {
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11a7 7 0 1 0 14 0a7 7 0 1 0-14 0M20 20l-3.6-3.6'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .popular .chips {
