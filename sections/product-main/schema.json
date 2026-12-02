@@ -249,11 +249,83 @@
       "default": "Ganhe {percentual} de cashback em compras a partir de {minimo}"
     },
     {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Desconto progressivo",
+      "group": "Destaques",
+      "help": "Os descontos por quantidade cadastrados no produto.",
+      "default": true
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título do desconto progressivo",
+      "group": "Destaques",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "default": "Leve mais, pague menos"
+    },
+    {
+      "id": "tiers_style",
+      "type": "select",
+      "label": "Estilo do desconto progressivo",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "options": [
+        {
+          "value": "list",
+          "label": "Lista"
+        },
+        {
+          "value": "cards",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "list"
+    },
+    {
       "id": "show_kits",
       "type": "boolean",
       "label": "Kits",
-      "group": "Conteúdo",
+      "group": "Destaques",
+      "help": "Os kits do catálogo que levam este produto.",
       "default": true
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Destaques",
+      "visible_if": {
+        "show_kits": true
+      },
+      "default": "Leve o kit"
+    },
+    {
+      "id": "kits_style",
+      "type": "select",
+      "label": "Estilo dos kits",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_kits": true
+      },
+      "help": "Simples: com uma borda fina. Em destaque: num bloco com um fundo suave na cor de destaque e o botão cheio.",
+      "options": [
+        {
+          "value": "list",
+          "label": "Simples"
+        },
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        }
+      ],
+      "default": "list"
     },
     {
       "id": "show_video",

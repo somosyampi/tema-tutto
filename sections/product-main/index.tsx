@@ -102,7 +102,7 @@ export default function ProductMain({ settings, store, model }: Props) {
       prices={settings.show_installments ? product.prices : { ...product.prices, installments: undefined }}
       variations={product.variations}
       skus={grid ? product.skus.map((sku) => ({ ...sku, images: { data: [] } })) : product.skus}
-      tiers={product.tiers}
+      tiers={settings.show_tiers ? product.tiers : []}
       flags={[...sale, ...(product.flags ?? [])]}
       ratings={settings.show_ratings ? product.rated?.ratings : undefined}
       warranty={settings.show_warranty ? product.warranty : undefined}
@@ -118,6 +118,7 @@ export default function ProductMain({ settings, store, model }: Props) {
       labels={{
         ...LABELS,
         add: settings.add_label || 'Comprar',
+        ...(settings.tiers_title && { tiers: settings.tiers_title }),
         ...(settings.cashback_text && { cashback: cashbackText(settings.cashback_text) }),
         ...(settings.cashback_from_text && { cashbackFrom: cashbackText(settings.cashback_from_text) }),
       }}
@@ -132,13 +133,13 @@ export default function ProductMain({ settings, store, model }: Props) {
           ))}
         </ul>
       )}
-      {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={{ add: 'Adicionar o kit à sacola' }} />)}
+      {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={{ add: 'Adicionar o kit à sacola', ...(settings.kits_title && { eyebrow: settings.kits_title }) }} />)}
       {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
     </ProductView>
   )
 
   return (
-    <div className="pdp" data-gallery={gallery}>
+    <div className="pdp" data-gallery={gallery} data-tiers={settings.tiers_style} data-kits={settings.kits_style}>
       <JsonLd
         data={productSchema({
           id: product.id,
