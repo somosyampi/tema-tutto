@@ -5090,14 +5090,13 @@ a.art:hover img {
 .combo-items {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
 }
 
 .combo-items > li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  display: grid;
+  gap: 8px;
 }
 
 .combo-media {
@@ -5117,6 +5116,20 @@ a.art:hover img {
 .combo-name {
   max-width: 180px;
   font-size: 14px;
+}
+
+.combo label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.combo select {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-small);
+  background: var(--c-surface);
 }
 
 .combo-total {
