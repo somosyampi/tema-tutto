@@ -28,7 +28,8 @@
       "Nova opção para esconder os filtros das categorias e da busca.",
       "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo.",
       "Desconto pelo valor da compra na página do produto, com título e nota editáveis.",
-      "Desconto progressivo, kits e compre junto com título e estilo próprios."
+      "Desconto progressivo, kits e compre junto com título e estilo próprios.",
+      "Correção: o seletor de variação do compre junto aparecia sem o estilo do tema."
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [
