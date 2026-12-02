@@ -2,7 +2,7 @@ import type { AnchorHTMLAttributes } from 'react'
 
 type Props = AnchorHTMLAttributes<HTMLAnchorElement> & { href: string | URL; prefetch?: boolean | null; replace?: boolean; scroll?: boolean }
 
-// ponytail: o pacote ainda escreve as rotas do headless-store (/produto/…); aqui viram as da loja (/…/p), até ele receber as do núcleo.
+// ponytail: o pacote escreve as rotas no formato próprio (/produto/…); aqui viram as da loja (/…/p), até ele usar as do núcleo.
 const ROUTES: [RegExp, string][] = [
   [/^\/produto\/([^/?#]+)/, '/$1/p'],
   [/^\/colecao\/([^/?#]+)/, '/$1/l'],

@@ -57,6 +57,34 @@ Yampi monta o modelo de cada página com o núcleo (`@yampi/storefront-core`), e
     mesmo desenho. O nome do departamento escolhe o ícone quando o lojista não escolhe um: palavra nova vai para
     `GUESSES`.
 
+## Estilo do tema
+
+- **Segmento:** magazine: a loja de muitos departamentos (eletro, casa, beleza, moda, mercado), puxada por oferta.
+- **Tom:** varejo denso e organizado: muita coisa na tela, mas com hierarquia clara e o preço sempre em
+  evidência. Os textos são diretos e prestativos ("O que você procura hoje?", "Os produtos que todo mundo está
+  levando", "Ache o presente certo para o seu bolso") e falam de departamento, oferta, cupom, Pix e parcelas.
+- **Tipografia:** Bricolage Grotesque nos títulos, grotesca de personalidade, no peso 700; Figtree no texto, em
+  15px, limpa e compacta. O preço tem peso próprio (800) e pode usar outra fonte (`--font-price`); a Sofia Sans
+  Condensed é a dos títulos e preços do Liquida.
+- **Cores:** `--c-canvas` lilás-acinzentado por trás de painéis `--c-surface` brancos, `--c-accent` roxo no botão,
+  `--c-header` roxo forte com a barra de departamentos branca (`--c-nav`) e o amarelo de `--c-sale` e
+  `--c-highlight` só em selo, oferta e aviso. `--c-pix` verde marca o preço no Pix; o rodapé é roxo-noite.
+- **Formas e ritmo:** painéis brancos com cantos de 12px sobre o fundo (ou a página contínua, em `panels`), botão
+  de 10px e sombra leve. Tudo é compacto: margem lateral de 12px e espaços de 12 a 14px vezes `density`. Foto
+  quadrada, inteira, sobre branco (`--c-media`); o card junta selo, nota, Pix, parcelas e frete grátis.
+- **Variações:** cabeçalho magazine (busca no centro e departamentos embaixo), com o logo no centro ou compacto;
+  sacola em gaveta, janela ou sob o ícone; rodapé em colunas com atendimento, compacto ou marca grande; card em
+  painel, limpo ou etiqueta de preço; galeria ao lado, embaixo ou em grade; detalhes em abas ou sanfona; filtros
+  na lateral, no topo ou na gaveta; banner principal em carrossel com destaques ao lado, de ponta a ponta ou na
+  largura do conteúdo; departamentos em círculos, blocos ou cartões.
+- **Presets:** Tutto (o padrão), Liquida (preto, amarelo e laranja, Sofia Sans Condensed em maiúsculas, cantos
+  retos, mais compacto, card de etiqueta de preço) e Essencial (branco e verde-petróleo, Figtree nos títulos,
+  página contínua, mais ar, botão em pílula, logo no centro e card limpo).
+- **Fotos:** produto recortado em fundo branco, de frente, para a vitrine; nos banners, campanha com o produto
+  grande e espaço para o preço, ou a casa e a família em cena, sem rosto identificável nem logo de marca.
+- **Evite:** ar demais e tipografia delicada, foto de ambiente no card, amarelo fora de oferta e promoção e card
+  que muda a ordem das informações: preço, Pix e parcelas ficam sempre no mesmo lugar.
+
 ## Antes de dar por pronto
 
 - `npm run build`: valida o contrato e compila.
@@ -87,5 +115,5 @@ Yampi monta o modelo de cada página com o núcleo (`@yampi/storefront-core`), e
 
 ## Pull requests
 
-- Toda mudança entra por branch e pull request, com a label `headless-store`. O merge fica com quem revisa.
+- Toda mudança entra por branch e pull request. O merge fica com quem revisa.
 - A descrição é curta, em português: o que muda, por quê, o que quem usa precisa trocar e como foi conferido.

@@ -5,5 +5,30 @@
     "product"
   ],
   "limit": 1,
-  "settings": []
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Compre junto e economize"
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "help": "Simples: com uma borda fina. Em destaque: num bloco com um fundo suave na cor de destaque.",
+      "options": [
+        {
+          "value": "plain",
+          "label": "Simples"
+        },
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        }
+      ],
+      "default": "plain"
+    }
+  ]
 }

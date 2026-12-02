@@ -3939,8 +3939,16 @@ a.art:hover img {
   margin-top: 20px;
 }
 
-.popular-title {
-  font-weight: 800;
+.popular .eyebrow {
+  font-size: inherit;
+}
+
+.popular .chips a::before {
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11a7 7 0 1 0 14 0a7 7 0 1 0-14 0M20 20l-3.6-3.6'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .popular .chips {
@@ -3968,6 +3976,11 @@ a.art:hover img {
   font-size: 19px;
 }
 
+.filters-head .icon {
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
 .filters-selected {
   display: flex;
   flex-wrap: wrap;
@@ -3987,9 +4000,12 @@ a.art:hover img {
   font-weight: 700;
 }
 
-.filters-selected .icon {
+.filters-selected a:not(.filters-clear)::after {
   width: 14px;
   height: 14px;
+  background: currentColor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .filters-selected .filters-clear {
@@ -3997,12 +4013,17 @@ a.art:hover img {
   text-decoration: underline;
 }
 
-.filters-groups {
-  padding: 4px 20px;
+.filter {
+  margin: 0 20px;
+  border-bottom: 1px solid var(--c-line);
 }
 
-.filter {
-  border-bottom: 1px solid var(--c-line);
+.filter:first-of-type {
+  margin-top: 4px;
+}
+
+.filter:last-of-type {
+  margin-bottom: 4px;
 }
 
 .filter summary {
@@ -4014,13 +4035,17 @@ a.art:hover img {
   font-size: 15px;
 }
 
-.filter summary .icon {
+.filter summary::after {
+  flex: none;
   width: 18px;
   height: 18px;
+  background: currentColor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
   transition: rotate 0.2s;
 }
 
-.filter[open] summary .icon {
+.filter[open] summary::after {
   rotate: 180deg;
 }
 
@@ -4071,9 +4096,8 @@ a.art:hover img {
     0 0 0 4px var(--c-accent);
 }
 
-.filter-count {
+.filter .note {
   margin-left: auto;
-  color: var(--c-muted);
   font-size: 12px;
 }
 
@@ -4089,11 +4113,24 @@ a.art:hover img {
   width: min(100vw - 40px, 380px);
   height: 100dvh;
   max-height: none;
+  overflow-y: auto;
 }
 
-.filters:popover-open .filters-groups {
-  flex: 1;
-  overflow: auto;
+.filters:popover-open .filters-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--c-surface);
+}
+
+/* As sombras cobrem o que rola por baixo do botão: os grupos rolam com a gaveta inteira. */
+.filters:popover-open .filters-done {
+  position: sticky;
+  bottom: 20px;
+  margin-top: auto;
+  box-shadow:
+    0 -12px 0 var(--c-surface),
+    0 20px 0 var(--c-surface);
 }
 
 .filters::backdrop {
@@ -4149,10 +4186,14 @@ a.art:hover img {
     position: relative;
     inset: auto;
     z-index: 6;
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     width: auto;
     height: auto;
+    min-height: 42px;
     margin-bottom: 4px;
+    padding: 0 240px 0 0;
     overflow: visible;
     background: none;
   }
@@ -4163,19 +4204,14 @@ a.art:hover img {
   }
 
   .listing[data-filters='topo'] .filters-selected {
+    flex-basis: 100%;
+    margin-bottom: -8px;
     padding: 10px 0 0;
-  }
-
-  .listing[data-filters='topo'] .filters-groups {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    min-height: 42px;
-    padding: 0 240px 0 0;
   }
 
   .listing[data-filters='topo'] .filter {
     position: relative;
+    margin: 0;
     border: 0;
   }
 
@@ -4564,6 +4600,11 @@ a.art:hover img {
   font-weight: 700;
 }
 
+.cashback-from {
+  color: var(--c-muted);
+  font-weight: 600;
+}
+
 .groups ul {
   display: flex;
   flex-wrap: wrap;
@@ -4661,6 +4702,19 @@ a.art:hover img {
   background: var(--tint);
 }
 
+.pdp[data-tiers='cards'] .tiers ul {
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+.pdp[data-tiers='cards'] .tiers button {
+  flex-direction: column;
+  gap: 4px;
+  justify-content: center;
+  height: 100%;
+  padding: 12px 8px;
+  text-align: center;
+}
+
 .customizations {
   display: grid;
   gap: 12px;
@@ -4734,6 +4788,35 @@ a.art:hover img {
   color: var(--c-accent);
 }
 
+.spend-tiers {
+  padding: 14px 16px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r);
+}
+
+.spend-tiers ul {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.spend-tiers li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.spend-tiers li::before {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c-sale);
+  content: '';
+}
+
 .kit {
   display: grid;
   gap: 10px;
@@ -4797,6 +4880,16 @@ a.art:hover img {
 
 .kit-total strong {
   font: var(--price-weight) 20px / 1.2 var(--font-price);
+}
+
+.pdp[data-kits='boxed'] .kit {
+  border-color: transparent;
+  background: var(--tint);
+}
+
+.pdp[data-kits='boxed'] .kit .button-ghost {
+  background: var(--c-button);
+  color: var(--c-button-text);
 }
 
 .product-info .video {
@@ -4982,6 +5075,11 @@ a.art:hover img {
   border-radius: var(--r);
 }
 
+[data-combos='boxed'] .combo {
+  border-color: transparent;
+  background: var(--tint);
+}
+
 @media (min-width: 900px) {
   .combo {
     grid-template-columns: 1fr auto;
@@ -4992,14 +5090,13 @@ a.art:hover img {
 .combo-items {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
 }
 
 .combo-items > li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  display: grid;
+  gap: 8px;
 }
 
 .combo-media {
@@ -5019,6 +5116,20 @@ a.art:hover img {
 .combo-name {
   max-width: 180px;
   font-size: 14px;
+}
+
+.combo label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.combo select {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-small);
+  background: var(--c-surface);
 }
 
 .combo-total {

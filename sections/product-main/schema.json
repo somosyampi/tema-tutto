@@ -167,11 +167,194 @@
       ]
     },
     {
+      "id": "show_cashback",
+      "type": "boolean",
+      "label": "Cashback",
+      "group": "Destaques",
+      "help": "As faixas de cashback vêm das configurações da loja. O valor sai do preço da variação escolhida.",
+      "default": true
+    },
+    {
+      "id": "cashback_format",
+      "type": "select",
+      "label": "Formato do cashback",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "help": "Automático mostra o valor em reais quando ele chega ao limite abaixo, e o percentual quando não chega.",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automático"
+        },
+        {
+          "value": "percent",
+          "label": "Percentual"
+        },
+        {
+          "value": "value",
+          "label": "Reais"
+        }
+      ],
+      "default": "auto"
+    },
+    {
+      "id": "cashback_threshold",
+      "type": "number",
+      "label": "Limite do automático (R$)",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_format": "auto"
+      },
+      "min": 0,
+      "max": 500,
+      "step": 0.5,
+      "default": 5
+    },
+    {
+      "id": "cashback_text",
+      "type": "text",
+      "label": "Texto do cashback",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "help": "{cashback} vira o cashback no formato escolhido; {percentual}, o percentual; {valor}, o valor em reais.",
+      "default": "Ganhe {cashback} de cashback"
+    },
+    {
+      "id": "cashback_from",
+      "type": "boolean",
+      "label": "Avisar a partir de que valor vale o cashback",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "help": "Nos produtos que custam menos que o mínimo da primeira faixa.",
+      "default": false
+    },
+    {
+      "id": "cashback_from_text",
+      "type": "text",
+      "label": "Texto do aviso",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_from": true
+      },
+      "help": "{percentual} vira o percentual; {minimo}, o valor mínimo da compra.",
+      "default": "Ganhe {percentual} de cashback em compras a partir de {minimo}"
+    },
+    {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Desconto progressivo",
+      "group": "Destaques",
+      "help": "Os descontos por quantidade cadastrados no produto.",
+      "default": true
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título do desconto progressivo",
+      "group": "Destaques",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "default": "Leve mais, pague menos"
+    },
+    {
+      "id": "tiers_style",
+      "type": "select",
+      "label": "Estilo do desconto progressivo",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "options": [
+        {
+          "value": "list",
+          "label": "Lista"
+        },
+        {
+          "value": "cards",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "list"
+    },
+    {
+      "id": "show_spend",
+      "type": "boolean",
+      "label": "Desconto pelo valor da compra",
+      "group": "Destaques",
+      "help": "As faixas de desconto pelo valor da compra que valem para este produto, cadastradas nos descontos da loja.",
+      "default": true
+    },
+    {
+      "id": "spend_title",
+      "type": "text",
+      "label": "Título do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "default": "Desconto pelo valor da compra"
+    },
+    {
+      "id": "spend_note",
+      "type": "text",
+      "label": "Nota do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "help": "Vazia, a nota some: deixe vazia quando o desconto vale para a loja toda.",
+      "default": "Em produtos participantes"
+    },
+    {
       "id": "show_kits",
       "type": "boolean",
       "label": "Kits",
-      "group": "Conteúdo",
+      "group": "Destaques",
+      "help": "Os kits do catálogo que levam este produto.",
       "default": true
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Destaques",
+      "visible_if": {
+        "show_kits": true
+      },
+      "default": "Leve o kit"
+    },
+    {
+      "id": "kits_style",
+      "type": "select",
+      "label": "Estilo dos kits",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_kits": true
+      },
+      "help": "Simples: com uma borda fina. Em destaque: num bloco com um fundo suave na cor de destaque e o botão cheio.",
+      "options": [
+        {
+          "value": "list",
+          "label": "Simples"
+        },
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        }
+      ],
+      "default": "list"
     },
     {
       "id": "show_video",

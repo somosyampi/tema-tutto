@@ -60,7 +60,8 @@ export default function Header({ settings, store, model }: Props) {
               storeId={store.id}
               complete={settings.search_complete !== false}
               popular={settings.search_popular !== false}
-              labels={{ placeholder: settings.search_placeholder || 'Buscar', input: 'Buscar produtos' }}
+              terms={((settings.search_terms as string | null) ?? '').split('\n').map((term) => term.trim()).filter(Boolean)}
+              labels={{ placeholder: settings.search_placeholder || 'Buscar', input: 'Buscar produtos', ...(settings.search_title && { top: settings.search_title }) }}
             />
           </div>
           <div className="hd-tools">

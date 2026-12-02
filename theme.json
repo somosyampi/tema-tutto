@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,12 @@
       "Três estilos de cabeçalho, sacola, rodapé, card e filtros no editor"
     ],
     "changes": [
-      "A opção de esconder a trilha de navegação na listagem de produtos passou a funcionar."
+      "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável.",
+      "Filtros com quantos grupos começam abertos, um aberto por vez e os de marca e de categorias ligáveis.",
+      "Nova opção para esconder os filtros das categorias e da busca.",
+      "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo.",
+      "Desconto pelo valor da compra na página do produto, com título e nota editáveis.",
+      "Desconto progressivo, kits e compre junto com título e estilo próprios."
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [
