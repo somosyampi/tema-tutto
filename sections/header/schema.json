@@ -26,7 +26,24 @@
       "type": "boolean",
       "label": "Mais buscados ao clicar no campo",
       "group": "Busca",
+      "help": "Os termos que os clientes mais buscam na loja. Eles vêm das buscas feitas nela: numa loja nova, a lista começa vazia.",
       "default": true
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "help": "Um termo por linha. Aparecem ao clicar no campo, antes dos mais buscados.",
+      "placeholder": "Air fryer\nSmart TV"
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "help": "O título da lista que abre ao clicar no campo.",
+      "default": "Mais buscados"
     },
     {
       "id": "menu_label",
