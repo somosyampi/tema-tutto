@@ -5,6 +5,7 @@ import { plain } from '@yampi/store-components/lib/format'
 import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
+import { SpendTiers } from '@yampi/store-components/spend-tiers'
 import { Video } from '@yampi/store-components/video'
 import type { ReactNode } from 'react'
 import { Icon } from '../../src/icons'
@@ -132,6 +133,9 @@ export default function ProductMain({ settings, store, model }: Props) {
             </li>
           ))}
         </ul>
+      )}
+      {settings.show_spend && product.spend && (
+        <SpendTiers tiers={product.spend} labels={{ ...(settings.spend_title && { title: settings.spend_title }), note: settings.spend_note }} />
       )}
       {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={{ add: 'Adicionar o kit à sacola', ...(settings.kits_title && { eyebrow: settings.kits_title }) }} />)}
       {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}

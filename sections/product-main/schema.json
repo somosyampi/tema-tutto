@@ -288,6 +288,35 @@
       "default": "list"
     },
     {
+      "id": "show_spend",
+      "type": "boolean",
+      "label": "Desconto pelo valor da compra",
+      "group": "Destaques",
+      "help": "As faixas de desconto pelo valor da compra que valem para este produto, cadastradas nos descontos da loja.",
+      "default": true
+    },
+    {
+      "id": "spend_title",
+      "type": "text",
+      "label": "Título do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "default": "Desconto pelo valor da compra"
+    },
+    {
+      "id": "spend_note",
+      "type": "text",
+      "label": "Nota do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "help": "Vazia, a nota some: deixe vazia quando o desconto vale para a loja toda.",
+      "default": "Em produtos participantes"
+    },
+    {
       "id": "show_kits",
       "type": "boolean",
       "label": "Kits",

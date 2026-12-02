@@ -4788,6 +4788,35 @@ a.art:hover img {
   color: var(--c-accent);
 }
 
+.spend-tiers {
+  padding: 14px 16px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r);
+}
+
+.spend-tiers ul {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.spend-tiers li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.spend-tiers li::before {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c-sale);
+  content: '';
+}
+
 .kit {
   display: grid;
   gap: 10px;
