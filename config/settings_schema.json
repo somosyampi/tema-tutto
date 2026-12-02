@@ -824,8 +824,13 @@
       {
         "value": "gaveta",
         "label": "Gaveta"
+      },
+      {
+        "value": "oculto",
+        "label": "Esconder filtros"
       }
     ],
+    "help": "No celular, os filtros abrem sempre na gaveta.",
     "default": "lateral"
   },
   {

@@ -77,7 +77,8 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
   const sorts: [Sort | undefined, string][] = [[undefined, 'Relevância'], ...SORT_KEYS.filter((sort) => settings[`sort_${sort}`] !== false).map((sort): [Sort, string] => [sort, SORTS[sort]])]
   const current = sorts.find(([sort]) => sort === listing.state.sort_by)?.[1] ?? 'Relevância'
   const filtering = Object.values(listing.state.filters ?? {}).flat().length
-  const facets = listing.facets.length > 0
+  const shown = style === 'oculto' ? [] : listing.facets
+  const facets = shown.length > 0
   const columns = Number(settings.columns) || 5
   const done = `Ver ${count(listing.total)}`
 
@@ -132,7 +133,7 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
 
       <div className="listing-body">
         <Filters
-          facets={listing.facets}
+          facets={shown}
           state={listing.state}
           base={listing.base}
           extra={listing.extra}
