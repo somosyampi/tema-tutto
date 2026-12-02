@@ -77,7 +77,9 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
   const sorts: [Sort | undefined, string][] = [[undefined, 'Relevância'], ...SORT_KEYS.filter((sort) => settings[`sort_${sort}`] !== false).map((sort): [Sort, string] => [sort, SORTS[sort]])]
   const current = sorts.find(([sort]) => sort === listing.state.sort_by)?.[1] ?? 'Relevância'
   const filtering = Object.values(listing.state.filters ?? {}).flat().length
-  const shown = style === 'oculto' ? [] : listing.facets
+  const { filters_open: open, filters_exclusive: exclusive, filter_brands: brands, filter_categories: categories } = model.settings
+  const shown =
+    style === 'oculto' ? [] : listing.facets.filter(({ param }) => (brands !== false || !param.startsWith('brand')) && (categories !== false || !param.startsWith('categor')))
   const facets = shown.length > 0
   const columns = Number(settings.columns) || 5
   const done = `Ver ${count(listing.total)}`
@@ -138,8 +140,8 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
           base={listing.base}
           extra={listing.extra}
           total={listing.total}
-          open={style === 'topo' ? 0 : 5}
-          exclusive={style === 'topo'}
+          open={style === 'topo' ? 0 : open === 'all' ? undefined : Number(open ?? 5)}
+          exclusive={style === 'topo' || exclusive === true}
           labels={{ results_one: done, results_other: done }}
         />
         <div className="listing-results">

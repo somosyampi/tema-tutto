@@ -830,8 +830,90 @@
         "label": "Esconder filtros"
       }
     ],
-    "help": "No celular, os filtros abrem sempre na gaveta.",
+    "help": "No celular, os filtros abrem sempre na gaveta. Eles vêm do cadastro dos produtos da loja: a marca, as categorias e os filtros de cada produto, como cor e voltagem.",
     "default": "lateral"
+  },
+  {
+    "id": "filters_open",
+    "type": "select",
+    "label": "Grupos abertos",
+    "group": "Listagem",
+    "visible_if": {
+      "listing_filters": [
+        "lateral",
+        "gaveta"
+      ]
+    },
+    "options": [
+      {
+        "value": "all",
+        "label": "Todos"
+      },
+      {
+        "value": "5",
+        "label": "Os 5 primeiros"
+      },
+      {
+        "value": "3",
+        "label": "Os 3 primeiros"
+      },
+      {
+        "value": "2",
+        "label": "Os 2 primeiros"
+      },
+      {
+        "value": "1",
+        "label": "O primeiro"
+      },
+      {
+        "value": "0",
+        "label": "Nenhum"
+      }
+    ],
+    "help": "Os outros grupos começam fechados.",
+    "default": "5"
+  },
+  {
+    "id": "filters_exclusive",
+    "type": "boolean",
+    "label": "Um grupo aberto por vez",
+    "group": "Listagem",
+    "visible_if": {
+      "listing_filters": [
+        "lateral",
+        "gaveta"
+      ]
+    },
+    "help": "Abrir um grupo fecha o que estava aberto.",
+    "default": false
+  },
+  {
+    "id": "filter_brands",
+    "type": "boolean",
+    "label": "Filtro de marca",
+    "group": "Listagem",
+    "visible_if": {
+      "listing_filters": [
+        "lateral",
+        "topo",
+        "gaveta"
+      ]
+    },
+    "default": true
+  },
+  {
+    "id": "filter_categories",
+    "type": "boolean",
+    "label": "Filtro de categorias",
+    "group": "Listagem",
+    "visible_if": {
+      "listing_filters": [
+        "lateral",
+        "topo",
+        "gaveta"
+      ]
+    },
+    "default": true
   },
   {
     "id": "footer_style",
