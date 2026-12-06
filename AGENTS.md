@@ -81,6 +81,20 @@ desenha.
   `deals`, `departments`, `featured`, `price-ranges`, `ranking`, `shelf` e `tabs`) ficaram de fora: listam
   outros produtos, levam para outras páginas da loja ou servem só à página inicial.
 
+## Busca e filtros
+
+- A categoria, a coleção, a promoção e a busca dividem a vitrine de `src/listing.tsx`. Filtros, ordenação e
+  paginação são links e funcionam sem JavaScript.
+- A raiz da vitrine leva `data-yampi-listing`, e tudo o que muda fica dentro dela: grade, filtros, contagem,
+  ordenação e paginação. Quando um link ou um formulário `GET` de dentro dela aponta para o mesmo caminho com
+  outra busca, o script da plataforma troca só essa área, sem recarregar a página.
+- O painel de filtros é o `aside#filtros` do store-components; pelo `id`, ele volta aberto depois da troca.
+  Painel novo precisa de `id` fixo.
+- Enquanto a página nova não chega, a área ganha `data-yampi-loading` e `aria-busy`: os cards viram o esqueleto,
+  só em CSS, com a animação sob `prefers-reduced-motion: no-preference`.
+- Depois da troca, o `src/client.tsx` monta as ilhas da área nova (evento `yampi:listing`) e solta as que saíram
+  da página.
+
 ## Estilo do tema
 
 - **Segmento:** magazine: a loja de muitos departamentos (eletro, casa, beleza, moda, mercado), puxada por oferta.

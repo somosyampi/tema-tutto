@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,9 +23,8 @@
       "Três estilos de cabeçalho, sacola, rodapé, card e filtros no editor"
     ],
     "changes": [
-      "Landing pages: a página de venda de um produto, com a compra que leva direto ao checkout ou abre o sacola",
-      "Seções da landing page: compra, contagem regressiva, pessoas na loja, compre junto, avaliações, garantias, perguntas frequentes e imagem e texto",
-      "As seções banners, carrossel de imagens, cupons, imagem com texto, mosaico de campanhas, benefícios, depoimentos e texto, entre outras, também nas landing pages",
+      "Filtros, ordenação e páginas da vitrine trocam os produtos sem recarregar a página, com os cards em carregamento enquanto a lista nova chega",
+      "Voltar e avançar do navegador trocam a lista do mesmo jeito, e o painel de filtros aberto continua aberto",
       "As outras páginas da loja não mudam"
     ],
     "demo": "https://tema-tutto.yampi-store.com",

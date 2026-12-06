@@ -85,7 +85,7 @@ export function ListingView({ listing, model, settings, title, empty, crumbs, af
   const done = `Ver ${count(listing.total)}`
 
   return (
-    <div className="listing" data-filters={facets ? style : undefined} style={{ '--cols': columns, '--cols-m': Number(settings.columns_mobile) || 2 } as CSSProperties}>
+    <div data-yampi-listing="" className="listing" data-filters={facets ? style : undefined} style={{ '--cols': columns, '--cols-m': Number(settings.columns_mobile) || 2 } as CSSProperties}>
       <header className="listing-head">
         {crumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={title} siteUrl={listing.siteUrl} />}
         <div className="listing-title">
