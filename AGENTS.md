@@ -58,6 +58,29 @@ Yampi monta o modelo de cada página com o núcleo (`@yampi/storefront-core`), e
     mesmo desenho. O nome do departamento escolhe o ícone quando o lojista não escolhe um: palavra nova vai para
     `GUESSES`.
 
+## Landing pages
+
+A landing page é a página de venda de um produto, em `/pages/{slug}`. O documento dela é da loja, e o tema só a
+desenha.
+
+- `templates/landing.json`: a composição com que uma landing page nova começa (contagem regressiva, compra,
+  garantias, imagem e texto, avaliações e perguntas frequentes), sem seção fixa.
+- `sections/kit-*/`: as 8 seções do kit de conversão (`kit-offer`, `kit-countdown`, `kit-visitors`,
+  `kit-combos`, `kit-reviews`, `kit-guarantees`, `kit-faq` e `kit-story`). Cada uma desenha só com
+  `model.page === 'landing'` e leva só o `index.tsx`: o schema vem do núcleo, e o build recusa o tema se faltar
+  alguma.
+- A compra (`LandingOffer`), a contagem regressiva (`LandingCountdown`) e as pessoas na loja (`LandingVisitors`)
+  são ilhas registradas no `src/client.tsx`. A compra recebe só os campos do produto que usa e aproveita o
+  invólucro e o tamanho das fotos da página de produto (`sections/product-main/`). O botão do kit diz "Adicionar
+  o kit à sacola" (`addKit`, o mesmo texto da página de produto, com os `LABELS` dela), com a palavra "sacola"
+  do tema.
+- O CSS das classes `landing-*` fica no fim do `styles/theme.css`, com os tokens do tema. As seções do kit saem
+  em painéis, como as do tema, e a contagem regressiva é uma faixa no amarelo de destaque.
+- Têm `landing` em `pages` as seções de conteúdo que só leem os próprios campos: `banners`, `carousel`,
+  `coupons`, `faq`, `image-text`, `mosaic`, `perks`, `testimonials`, `text` e `video`. As outras (`brands`,
+  `deals`, `departments`, `featured`, `price-ranges`, `ranking`, `shelf` e `tabs`) ficaram de fora: listam
+  outros produtos, levam para outras páginas da loja ou servem só à página inicial.
+
 ## Estilo do tema
 
 - **Segmento:** magazine: a loja de muitos departamentos (eletro, casa, beleza, moda, mercado), puxada por oferta.
