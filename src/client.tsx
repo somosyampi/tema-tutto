@@ -25,29 +25,38 @@ if (marker) {
   const container = document.createElement('yampi-root')
   marker.replaceWith(container)
   const root = createRoot(container)
-  const portals: ReactNode[] = []
+  let portals: { island: HTMLElement; portal: ReactNode }[] = []
+  let key = 0
 
   const pending = () =>
     [...document.querySelectorAll<HTMLElement>('yampi-island:not([data-on])')].filter((island) => !island.parentElement?.closest('yampi-island:not([data-on])'))
-  for (let islands = pending(); islands.length; islands = pending()) {
-    for (const island of islands) {
-      const html = island.querySelector('yampi-slot')?.innerHTML
-      island.dataset.on = ''
-      island.replaceChildren()
-      const Component = ISLANDS[island.dataset.c!] as ComponentType<{ children?: ReactNode }>
-      const own = JSON.parse(island.dataset.p!)
-      const element =
-        html === undefined ? (
-          <Component {...own} />
-        ) : (
-          <Component {...own}>
-            {/* @ts-expect-error */}
-            <yampi-slot dangerouslySetInnerHTML={{ __html: html }} />
-          </Component>
-        )
-      portals.push(createPortal(element, island, String(portals.length)))
-    }
-    // Na mesma tarefa, senão o navegador pinta as ilhas vazias antes do React.
-    flushSync(() => root.render(<CartProvider {...props}>{[...portals]}</CartProvider>))
+  const mount = () => {
+    portals = portals.filter(({ island }) => island.isConnected)
+    let islands = pending()
+    do {
+      for (const island of islands) {
+        const html = island.querySelector('yampi-slot')?.innerHTML
+        island.dataset.on = ''
+        island.replaceChildren()
+        const Component = ISLANDS[island.dataset.c!] as ComponentType<{ children?: ReactNode }>
+        const own = JSON.parse(island.dataset.p!)
+        const element =
+          html === undefined ? (
+            <Component {...own} />
+          ) : (
+            <Component {...own}>
+              {/* @ts-expect-error */}
+              <yampi-slot dangerouslySetInnerHTML={{ __html: html }} />
+            </Component>
+          )
+        portals.push({ island, portal: createPortal(element, island, String(key++)) })
+      }
+      // Na mesma tarefa, senão o navegador pinta as ilhas vazias antes do React.
+      flushSync(() => root.render(<CartProvider {...props}>{portals.map(({ portal }) => portal)}</CartProvider>))
+      islands = pending()
+    } while (islands.length)
   }
+
+  mount()
+  addEventListener('yampi:listing', mount)
 }

@@ -5556,3 +5556,38 @@ yampi-section:not(:first-child) .landing-countdown {
   padding-bottom: 0;
 }
 
+[data-yampi-listing][data-yampi-loading] .card {
+  pointer-events: none;
+}
+
+[data-yampi-listing][data-yampi-loading] .card * {
+  border-color: transparent;
+  background: none;
+  box-shadow: none;
+  color: transparent;
+}
+
+[data-yampi-listing][data-yampi-loading] .card :is(img, svg) {
+  visibility: hidden;
+}
+
+[data-yampi-listing][data-yampi-loading] .card :is(.card-media, .card-name, .price, .card-price) {
+  background: var(--tint);
+}
+
+[data-yampi-listing][data-yampi-loading] .card :is(.card-name, .price, .card-price) {
+  width: fit-content;
+  border-radius: min(var(--r), 4px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-yampi-listing][data-yampi-loading] .card :is(.card-media, .card-name, .price, .card-price) {
+    animation: listing-loading 0.9s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes listing-loading {
+  to {
+    opacity: 0.45;
+  }
+}
