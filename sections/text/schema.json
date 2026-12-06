@@ -6,7 +6,8 @@
     "product",
     "listing",
     "search",
-    "page"
+    "page",
+    "landing"
   ],
   "settings": [
     {
