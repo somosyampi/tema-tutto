@@ -13,9 +13,9 @@ import type { Props, Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'
 
-const PHOTO_SIZES = '(min-width: 1000px) 44vw, 92vw'
+export const PHOTO_SIZES = '(min-width: 1000px) 44vw, 92vw'
 const GRID_SIZES = '(min-width: 1000px) 26vw, 84vw'
-const LABELS = {
+export const LABELS = {
   installments: 'ou {text}',
   allInstallments: 'Ver todas as parcelas',
   pix: 'no Pix',

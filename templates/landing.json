@@ -1,0 +1,28 @@
+{
+  "sections": [
+    {
+      "id": "countdown",
+      "type": "kit-countdown"
+    },
+    {
+      "id": "offer",
+      "type": "kit-offer"
+    },
+    {
+      "id": "guarantees",
+      "type": "kit-guarantees"
+    },
+    {
+      "id": "story",
+      "type": "kit-story"
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews"
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq"
+    }
+  ]
+}

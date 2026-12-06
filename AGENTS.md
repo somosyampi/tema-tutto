@@ -11,6 +11,7 @@ Yampi monta o modelo de cada página com o núcleo (`@yampi/storefront-core`), e
 - `config/`: as configurações globais (`settings_schema.json`) e os presets.
 - `sections/<nome>/`: o `schema.json`, que é o que o editor mostra, e o `index.tsx`, com o HTML da seção, que
   recebe as `SectionProps` do núcleo.
+  As do kit de conversão da landing page (`kit-*`) levam só o `index.tsx`: o schema delas vem do núcleo.
 - `templates/` e `groups/`: as seções iniciais de cada página, o cabeçalho e o rodapé.
 - `src/`: o Worker (`index.tsx`), a montagem da página (`page.tsx`), o código do navegador e as ilhas
   (`client.tsx`, `countdown.tsx`, `copy.tsx`), o card de produto (`card.tsx`), a listagem de categoria e de
