@@ -385,6 +385,25 @@
     "default": 800
   },
   {
+    "id": "page_layout",
+    "type": "select",
+    "label": "Largura da página",
+    "group": "Layout",
+    "default": "contained",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "contained",
+        "label": "Contida"
+      },
+      {
+        "value": "full",
+        "label": "Tela cheia"
+      }
+    ],
+    "help": "Na tela cheia, banners e vitrines vão até a borda, e a largura máxima abaixo não vale."
+  },
+  {
     "id": "page_width",
     "type": "number",
     "label": "Largura do conteúdo (px)",
