@@ -14,9 +14,9 @@
     "react-dom": "19.3.0"
   },
   "peerDependencies": {
-    "@yampi/storefront-core": "^0.21.0"
+    "@yampi/storefront-core": "github:somosyampi/storefront-core#af1b02b85fabbec34490afb2f4a5875be4573fda"
   },
   "devDependencies": {
-    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.21.0"
+    "@yampi/storefront-core": "github:somosyampi/storefront-core#af1b02b85fabbec34490afb2f4a5875be4573fda"
   }
 }
