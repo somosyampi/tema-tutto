@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -57,9 +57,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Largura da página: contida ou em tela cheia, com banners até a borda e vitrine de 4 a 6 colunas nas telas grandes",
-      "Descrição e ficha técnica lado a lado no computador e uma abaixo da outra no celular; as abas e a sanfona seguem como opção",
-      "Especificações do produto em lista de nome e valor quando o texto do lojista traz esses pares"
+      "O catálogo de temas mostra os segmentos e os recursos do tema, para quem procura um tema filtrar por eles"
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [
