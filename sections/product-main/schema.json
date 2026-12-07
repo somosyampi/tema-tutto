@@ -357,6 +357,25 @@
       "default": "list"
     },
     {
+      "id": "info_layout",
+      "type": "select",
+      "label": "Descrição e detalhes",
+      "group": "Conteúdo",
+      "default": "side",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "side",
+          "label": "Lado a lado"
+        },
+        {
+          "value": "tabs",
+          "label": "Abas ou sanfona"
+        }
+      ],
+      "help": "Lado a lado: a descrição e a ficha técnica juntas no computador, uma abaixo da outra no celular. Abas ou sanfona: como em \"Descrição e ficha técnica\", nas configurações gerais."
+    },
+    {
       "id": "show_video",
       "type": "boolean",
       "label": "Vídeo do produto",

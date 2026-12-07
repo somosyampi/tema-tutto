@@ -5,6 +5,7 @@ import { plain } from '@yampi/store-components/lib/format'
 import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
+import { Specs } from '@yampi/store-components/specs'
 import { SpendTiers } from '@yampi/store-components/spend-tiers'
 import { Video } from '@yampi/store-components/video'
 import type { ReactNode } from 'react'
@@ -28,37 +29,6 @@ export const LABELS = {
 
 const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
 
-function specRows(html: string) {
-  if (/<table/i.test(html)) return null
-  const lines = html
-    .split(/<br\s*\/?>|<\/p>|<\/li>|<\/div>|\n/i)
-    .map(plain)
-    .filter(Boolean)
-  const rows = lines.flatMap((line) => {
-    const found = line.match(/^([^:]{1,48}):\s*(.+)$/)
-    return found ? [[found[1].trim(), found[2].trim()]] : []
-  })
-  return rows.length >= 2 && rows.length >= lines.length * 0.6 ? rows : null
-}
-
-function Spec({ html }: { html: string }) {
-  const rows = specRows(html)
-  if (!rows) return <Prose html={html} />
-
-  return (
-    <table className="spec">
-      <tbody>
-        {rows.map(([key, value], index) => (
-          <tr key={index}>
-            <th scope="row">{key}</th>
-            <td>{value}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  )
-}
-
 export default function ProductMain({ settings, store, model }: Props) {
   if (model.page !== 'product') return null
   const { product, siteUrl } = model
@@ -68,7 +38,7 @@ export default function ProductMain({ settings, store, model }: Props) {
   const specs = settings.show_specifications && product.specifications ? product.specifications : null
   const parts = [
     product.description && { id: 'descricao', title: 'Descrição', body: <Prose html={product.description} /> },
-    specs && { id: 'ficha', title: settings.specifications_title || 'Ficha técnica', body: <Spec html={specs} /> },
+    specs && { id: 'ficha', title: settings.specifications_title || 'Ficha técnica', body: <Specs html={specs} /> },
     settings.show_shipping && {
       id: 'entrega',
       title: 'Entrega e trocas',
@@ -178,7 +148,16 @@ export default function ProductMain({ settings, store, model }: Props) {
       )}
 
       {parts.length > 0 &&
-        (model.settings.product_details === 'sanfona' ? (
+        (settings.info_layout !== 'tabs' ? (
+          <div className="pdp-about">
+            {parts.map((part) => (
+              <section key={part.id} className={`about-${part.id}`} aria-labelledby={`sobre-${part.id}`}>
+                <h2 id={`sobre-${part.id}`}>{part.title}</h2>
+                {part.body}
+              </section>
+            ))}
+          </div>
+        ) : model.settings.product_details === 'sanfona' ? (
           <div className="pdp-folds">
             {parts.map((part, index) => (
               <details key={part.id} className="fold" open={index === 0}>
