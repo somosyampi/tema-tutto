@@ -4339,7 +4339,7 @@ a.art:hover img {
     align-items: start;
   }
 
-  .pdp[data-gallery='lateral'] .gallery {
+  .pdp[data-gallery='lateral'] .gallery:has(.gallery-thumbs) {
     grid-template-columns: 80px minmax(0, 1fr);
     align-items: start;
   }
