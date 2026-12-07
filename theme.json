@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,9 @@
       "Três estilos de cabeçalho, sacola, rodapé, card e filtros no editor"
     ],
     "changes": [
-      "Correção: a foto do produto com uma foto só ficava do tamanho de uma miniatura no computador, com as fotos ao lado"
+      "Largura da página: contida ou em tela cheia, com banners até a borda e vitrine de 4 a 6 colunas nas telas grandes",
+      "Descrição e ficha técnica lado a lado no computador e uma abaixo da outra no celular; as abas e a sanfona seguem como opção",
+      "Especificações do produto em lista de nome e valor quando o texto do lojista traz esses pares"
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [
