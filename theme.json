@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -22,10 +22,42 @@
       "Presets Tutto, Liquida e Essencial, cada um com seus estilos",
       "Três estilos de cabeçalho, sacola, rodapé, card e filtros no editor"
     ],
+    "segments": [
+      "moda",
+      "beleza",
+      "casa-e-decoracao",
+      "eletronicos",
+      "alimentos-e-bebidas",
+      "departamentos"
+    ],
+    "features": [
+      "mega-menu",
+      "contagem-regressiva",
+      "lookbook",
+      "vitrine-com-abas",
+      "ranking",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
     "changes": [
-      "Largura da página: contida ou em tela cheia, com banners até a borda e vitrine de 4 a 6 colunas nas telas grandes",
-      "Descrição e ficha técnica lado a lado no computador e uma abaixo da outra no celular; as abas e a sanfona seguem como opção",
-      "Especificações do produto em lista de nome e valor quando o texto do lojista traz esses pares"
+      "O catálogo de temas mostra os segmentos e os recursos do tema, para quem procura um tema filtrar por eles"
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [
