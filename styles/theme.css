@@ -3677,31 +3677,23 @@ a.art:hover img {
   border-radius: var(--r-small);
 }
 
-.prose table,
-.spec {
+.prose table {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
 }
 
-.prose :is(td, th),
-.spec :is(td, th) {
+.prose :is(td, th) {
   padding: 10px 14px;
   border-bottom: 1px solid var(--c-line);
   text-align: left;
   vertical-align: top;
 }
 
-.prose tr:nth-child(odd) :is(td, th),
-.spec tr:nth-child(odd) :is(td, th) {
+.prose tr:nth-child(odd) :is(td, th) {
   background: var(--c-canvas);
 }
 
-.spec th {
-  width: 36%;
-  color: var(--c-muted);
-  font-weight: 600;
-}
 
 
 .listing {
@@ -4260,7 +4252,7 @@ a.art:hover img {
 }
 
 .site[data-panels='paineis'] :is(.product, .pdp-split),
-.site[data-panels='paineis'] :is(.pdp-tabs, .pdp-folds, .pdp-more) {
+.site[data-panels='paineis'] :is(.pdp-tabs, .pdp-folds, .pdp-more, .pdp-about) {
   padding: var(--pad);
   border-radius: var(--r);
   background: var(--c-surface);
@@ -4929,7 +4921,8 @@ a.art:hover img {
 }
 
 .pdp-tabs,
-.pdp-folds {
+.pdp-folds,
+.pdp-about {
   margin-top: var(--gap);
 }
 
@@ -5589,5 +5582,89 @@ yampi-section:not(:first-child) .landing-countdown {
 @keyframes listing-loading {
   to {
     opacity: 0.45;
+  }
+}
+
+:root:has(main[data-width='full']) {
+  --wide: calc(100% - 2 * var(--gutter));
+}
+
+main[data-width='full'] .prose {
+  max-width: 72ch;
+}
+
+@media (min-width: 1000px) {
+  main[data-width='full'] .product {
+    grid-template-columns: minmax(0, 1.4fr) minmax(360px, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  :root:has(main[data-width='full']) [data-yampi-listing] .listing-body .products {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1600px) {
+  :root:has(main[data-width='full']) [data-yampi-listing] .listing-body .products {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1900px) {
+  :root:has(main[data-width='full']) [data-yampi-listing] .listing-body .products {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.pdp-about {
+  display: grid;
+  gap: 28px;
+}
+
+.pdp-about h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.specs {
+  margin: 0;
+  font-size: 14px;
+}
+
+.specs div {
+  display: grid;
+  grid-template-columns: minmax(110px, 36%) minmax(0, 1fr);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.specs div:nth-child(odd) {
+  background: var(--c-canvas);
+}
+
+.specs :is(dt, dd) {
+  margin: 0;
+  padding: 10px 14px;
+}
+
+.specs dt {
+  color: var(--c-muted);
+  font-weight: 600;
+}
+
+.specs-note {
+  margin-top: 10px;
+  color: var(--c-muted);
+  font-size: 13px;
+}
+
+@media (min-width: 1000px) {
+  .pdp-about:has(.about-ficha) {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    column-gap: calc(var(--pad) * 3);
+  }
+
+  .pdp-about .about-entrega {
+    grid-column: 1 / -1;
   }
 }

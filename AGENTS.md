@@ -95,6 +95,21 @@ desenha.
 - Depois da troca, o `src/client.tsx` monta as ilhas da área nova (evento `yampi:listing`) e solta as que saíram
   da página.
 
+## Largura e página de produto
+
+- A configuração global "Largura da página" (`page_layout`) escolhe entre a página contida e a tela cheia. Na
+  tela cheia, o `<main>` leva `data-width="full"`, a `--wide` vira a tela menos o gutter e o bloco do fim do
+  `styles/theme.css` dá à vitrine de 4 a 6 colunas e aumenta a galeria do produto; o texto longo (`.prose`) fica
+  em 72ch.
+- A descrição e os detalhes do produto têm dois layouts, no campo "Descrição e detalhes" (`info_layout`) da
+  seção do produto: lado a lado, o padrão, com a descrição e a ficha técnica em duas colunas no computador e uma
+  abaixo da outra no celular (`.pdp-about`), e abas ou sanfona, que seguem "Descrição e ficha técnica" das
+  configurações gerais.
+- Os detalhes passam pelo `Specs` do store-components: as linhas "nome: valor" e as tabelas de duas colunas
+  viram uma tabela de duas colunas, com as linhas alternadas, no lugar do leitor próprio que o tema tinha
+  (`dl.specs`), e o resto fica como texto. O tema não inventa campos de produto: medidas e cuidados só aparecem
+  quando o lojista os escreve nas especificações.
+
 ## Estilo do tema
 
 - **Segmento:** magazine: a loja de muitos departamentos (eletro, casa, beleza, moda, mercado), puxada por oferta.
