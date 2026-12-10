@@ -1,6 +1,6 @@
 {
   "name": "Mais vendidos",
-  "icon": "list-numbers",
+  "icon": "trophy",
   "pages": [
     "home",
     "product",
