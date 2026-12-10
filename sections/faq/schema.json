@@ -1,6 +1,6 @@
 {
   "name": "Perguntas frequentes",
-  "icon": "question",
+  "icon": "comment",
   "pages": [
     "home",
     "product",
