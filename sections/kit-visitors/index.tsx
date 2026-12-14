@@ -1,4 +1,4 @@
-import { LandingVisitors } from '@yampi/store-components/landing-visitors'
+import { LandingVisitors } from '@useyampi/store-components/landing-visitors'
 import type { Props } from '../../src/shared'
 
 export default function KitVisitors({ settings, model }: Props) {

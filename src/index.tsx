@@ -1,4 +1,4 @@
-import type { Model } from '@yampi/storefront-core/model'
+import type { Model } from '@useyampi/storefront-core/model'
 import { renderToReadableStream } from 'react-dom/server'
 import fonts from '../styles/fonts.css'
 import theme from '../styles/theme.css'

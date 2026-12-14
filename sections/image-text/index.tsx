@@ -1,5 +1,5 @@
-import type { Banner } from '@yampi/store-components/lib/home'
-import { RichText } from '@yampi/store-components/rich-text'
+import type { Banner } from '@useyampi/store-components/lib/home'
+import { RichText } from '@useyampi/store-components/rich-text'
 import { Art, cta, exampleBanner, Section, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 

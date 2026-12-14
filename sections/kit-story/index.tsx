@@ -1,4 +1,4 @@
-import { LandingStory } from '@yampi/store-components/landing-story'
+import { LandingStory } from '@useyampi/store-components/landing-story'
 import { Hint, type Props } from '../../src/shared'
 
 export default function KitStory({ id, settings, model, preview }: Props) {

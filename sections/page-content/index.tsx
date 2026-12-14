@@ -1,5 +1,5 @@
-import { Crumbs } from '@yampi/store-components/crumbs'
-import { Prose } from '@yampi/store-components/prose'
+import { Crumbs } from '@useyampi/store-components/crumbs'
+import { Prose } from '@useyampi/store-components/prose'
 import { Icon } from '../../src/icons'
 import type { Props } from '../../src/shared'
 import Link from '../../src/shims/link'

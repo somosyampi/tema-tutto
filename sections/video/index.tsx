@@ -1,5 +1,5 @@
-import { youtubeId } from '@yampi/store-components/lib/format'
-import { Video as Player } from '@yampi/store-components/video'
+import { youtubeId } from '@useyampi/store-components/lib/format'
+import { Video as Player } from '@useyampi/store-components/video'
 import { Hint, Section, type Props } from '../../src/shared'
 
 export default function Video({ settings, preview }: Props) {

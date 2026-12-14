@@ -1,5 +1,5 @@
-import type { Banner } from '@yampi/store-components/lib/home'
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import type { Banner } from '@useyampi/store-components/lib/home'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { cardOptions, ExampleCards, Products } from '../../src/card'
 import { Art, Head, Hint, Section, type Props } from '../../src/shared'
 

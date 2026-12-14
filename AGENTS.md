@@ -1,7 +1,7 @@
 # tema-tutto
 
 O Tutto é o tema de magazine da vitrine nova da Yampi, para lojas com muitos departamentos. A plataforma da
-Yampi monta o modelo de cada página com o núcleo (`@yampi/storefront-core`), e o tema só devolve o HTML. O
+Yampi monta o modelo de cada página com o núcleo (`@useyampi/storefront-core`), e o tema só devolve o HTML. O
 [README](README.md) explica o uso; este arquivo, como trabalhar no tema.
 
 ## Onde fica cada coisa
@@ -28,9 +28,9 @@ Yampi monta o modelo de cada página com o núcleo (`@yampi/storefront-core`), e
 2. **Nada de dado inventado.** Preço no Pix, parcelas, nota, frete grátis e o fim de uma oferta saem do modelo
    ou de um campo que o lojista preencheu. O texto que pede uma condição que a loja não tem (`{pix}`,
    `{parcelas}`) some, em vez de sair pela metade.
-3. **O HTML de cada seção mora na pasta dela.** Do `@yampi/store-components`, use só as peças de comportamento
+3. **O HTML de cada seção mora na pasta dela.** Do `@useyampi/store-components`, use só as peças de comportamento
    (preço, nota, compra rápida, carrinho, variação, busca, `https`), não seções inteiras.
-4. **Só quatro pacotes:** `react`, `react-dom`, `@yampi/store-components` e `@yampi/storefront-core`, além dos
+4. **Só quatro pacotes:** `react`, `react-dom`, `@useyampi/store-components` e `@useyampi/storefront-core`, além dos
    arquivos do tema. O build roda sem rede, com as versões que a plataforma escolhe, e recusa qualquer outro
    import.
 5. **JavaScript no navegador só onde HTML e CSS não chegam.** Menu de departamentos, filtros e sacola são

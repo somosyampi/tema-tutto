@@ -1,4 +1,4 @@
-import { Combos } from '@yampi/store-components/combos'
+import { Combos } from '@useyampi/store-components/combos'
 import { Hint, type Props } from '../../src/shared'
 
 export default function KitCombos({ settings, model, preview }: Props) {

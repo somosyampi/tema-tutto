@@ -1,5 +1,5 @@
-import { Questions } from '@yampi/store-components/questions'
-import { Reviews } from '@yampi/store-components/reviews'
+import { Questions } from '@useyampi/store-components/questions'
+import { Reviews } from '@useyampi/store-components/reviews'
 import { Hint, type Props } from '../../src/shared'
 
 export default function ProductFeedback({ settings, model, preview }: Props) {

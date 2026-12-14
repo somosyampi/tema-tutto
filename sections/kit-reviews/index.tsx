@@ -1,4 +1,4 @@
-import { Reviews } from '@yampi/store-components/reviews'
+import { Reviews } from '@useyampi/store-components/reviews'
 import { Hint, type Props } from '../../src/shared'
 
 export default function KitReviews({ settings, model, preview }: Props) {

@@ -1,4 +1,4 @@
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { cardOptions, ExampleCards, Products } from '../../src/card'
 import { Countdown, deadline } from '../../src/countdown'
 import { Icon } from '../../src/icons'

@@ -1,6 +1,6 @@
-import { day } from '@yampi/store-components/lib/format'
-import { Rating } from '@yampi/store-components/rating'
-import type { ReviewValue } from '@yampi/storefront-core/model'
+import { day } from '@useyampi/store-components/lib/format'
+import { Rating } from '@useyampi/store-components/rating'
+import type { ReviewValue } from '@useyampi/storefront-core/model'
 import { Head, Hint, Section, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 
