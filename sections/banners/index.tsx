@@ -1,4 +1,4 @@
-import type { Banner } from '@yampi/store-components/lib/home'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import { Art, exampleBanner, Section, type Props } from '../../src/shared'
 
 export default function Banners({ settings, store, preview }: Props) {

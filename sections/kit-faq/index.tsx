@@ -1,4 +1,4 @@
-import { LandingFaq } from '@yampi/store-components/landing-faq'
+import { LandingFaq } from '@useyampi/store-components/landing-faq'
 import { Hint, type Props, type Settings } from '../../src/shared'
 
 export default function KitFaq({ settings, model, preview }: Props) {

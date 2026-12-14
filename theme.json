@@ -1,6 +1,6 @@
 {
   "name": "Tutto",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "model": 2,
   "hosts": {
     "frame": [
@@ -57,7 +57,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
+      "Ajustes internos, sem mudança na loja."
     ],
     "demo": "https://tema-tutto.yampi-store.com",
     "images": [

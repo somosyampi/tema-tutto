@@ -1,5 +1,5 @@
-import { https } from '@yampi/store-components/lib/home'
-import type { CategoryValue } from '@yampi/storefront-core/model'
+import { https } from '@useyampi/store-components/lib/home'
+import type { CategoryValue } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { guessIcon, Icon } from '../../src/icons'
 import { Head, route, Section, type Props, type Settings } from '../../src/shared'

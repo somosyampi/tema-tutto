@@ -1,4 +1,4 @@
-import { LandingGuarantees } from '@yampi/store-components/landing-guarantees'
+import { LandingGuarantees } from '@useyampi/store-components/landing-guarantees'
 import { Icon } from '../../src/icons'
 import type { Props } from '../../src/shared'
 
